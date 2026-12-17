@@ -160,6 +160,12 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
               {t.process.finish}
             </span>
           </p>
+          <p className="mt-6 flex justify-center">
+            <Link href={`/${lang}/company-formation-saudi-arabia/`} className="group inline-flex items-center gap-2 font-semibold text-gold underline-offset-4 hover:underline">
+              {t.formation.linkLabel}
+              <Icon name="arrow" className="size-4 transition-transform group-hover:translate-x-1 rtl:group-hover:-translate-x-1" />
+            </Link>
+          </p>
         </div>
       </section>
 

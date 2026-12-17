@@ -18,7 +18,7 @@ const en = {
     },
     services: {
       "business-setup": {
-        title: "Company Formation & PRO Services in KSA",
+        title: "PRO, VAT & Business Setup Services in KSA",
         description:
           "Company formation, MISA licence and CR, PRO services, VAT registration and accounting, official translation and document attestation in Saudi Arabia.",
       },
@@ -299,6 +299,94 @@ const en = {
     map: "Get directions",
     waMessage: "Hello Alaman Ventures, I would like to book a consultation.",
     emailSubject: "Consultation enquiry",
+  },
+  // Pillar page for the target keyword "company formation in Saudi Arabia".
+  // TODO: client to review facts before launch; no fees or timelines are stated on purpose.
+  formation: {
+    seoTitle: "Company Formation in Saudi Arabia: Complete 2026 Guide",
+    seoDescription:
+      "How to set up a company in Saudi Arabia in 2026: MISA licence, commercial registration, legal structures, documents and post-registration steps explained.",
+    eyebrow: "Company formation guide",
+    title: "Company Formation in Saudi Arabia",
+    subtitle:
+      "A clear, step-by-step guide to setting up your company in the Kingdom, from the MISA investment licence to your first employee. Updated for 2026.",
+    updated: "Last reviewed: December 2026",
+    linkLabel: "Read our complete guide to company formation in Saudi Arabia",
+    startCta: "Start my company setup",
+    startMessage: "Hello Alaman Ventures, I'd like to start company formation in Saudi Arabia.",
+    intro: [
+      "Saudi Arabia is one of the fastest-moving markets in the world. Under Vision 2030 most sectors are open to foreign investors, and in many activities a foreign company or individual can own 100% of a Saudi entity.",
+      "Setting up still means working with several authorities in the right order. This guide explains who needs which licence, which legal structure fits, the documents you will need and what happens after registration, so you know what to expect before you start.",
+    ],
+    tocTitle: "In this guide",
+    whoTitle: "Do you need a MISA licence?",
+    who: [
+      { title: "Foreign investors", desc: "Foreign companies and individuals need an investment licence from the Ministry of Investment (MISA) before they can register a company." },
+      { title: "Saudi and GCC nationals", desc: "Saudi citizens, and in most cases GCC nationals, do not need a MISA licence and can register directly with the Ministry of Commerce." },
+    ],
+    entitiesTitle: "Choose the right legal structure",
+    entities: [
+      { title: "Limited Liability Company (LLC)", desc: "The most common choice for foreign investors. One or more shareholders, liability limited to their capital, and full foreign ownership in many activities." },
+      { title: "Branch of a foreign company", desc: "Lets an existing foreign company operate in the Kingdom under its own name. The parent company remains fully liable for the branch." },
+      { title: "Joint Stock Company", desc: "Suited to larger investments and companies planning to raise capital. The Companies Law also offers a Simplified Joint Stock Company." },
+      { title: "Regional Headquarters (RHQ)", desc: "For multinationals that manage their regional operations from Saudi Arabia, with dedicated incentives under the RHQ programme." },
+    ],
+    stepsTitle: "How to set up a company in Saudi Arabia, step by step",
+    steps: [
+      { title: "Define your activity and structure", desc: "Confirm your business activity (ISIC code), whether it is open to foreign ownership, and the right legal entity." },
+      { title: "Prepare, attest and translate documents", desc: "Parent company or shareholder documents are attested by the Saudi embassy in the home country and translated into Arabic." },
+      { title: "Obtain the MISA investment licence", desc: "Apply to the Ministry of Investment with your documents and business details." },
+      { title: "Reserve the trade name and draft the articles", desc: "Reserve your company name and prepare the articles of association." },
+      { title: "Register the company", desc: "Issue your Commercial Registration (CR) with the Ministry of Commerce and join the Chamber of Commerce." },
+      { title: "Lease an office and get the municipal licence", desc: "Register a business address, sign your lease on Ejar and obtain the municipal licence through Balady." },
+      { title: "Register with government platforms", desc: "ZATCA for Zakat and VAT, GOSI, Qiwa, Muqeem and the National Address." },
+      { title: "Open a bank account and hire", desc: "Open your corporate bank account, deposit capital where required, and issue work visas and Iqamas for your team." },
+    ],
+    docsTitle: "Documents you will typically need",
+    docsIntro: "Exact requirements depend on your activity and shareholders. As a starting point:",
+    docs: [
+      "Commercial registration (or equivalent) of the parent company",
+      "Articles of association of the parent company",
+      "Board resolution approving the Saudi investment and appointing the manager",
+      "Latest audited financial statements of the parent company",
+      "Passport copies of the shareholders and the appointed manager",
+      "Power of attorney for the person handling the registration",
+    ],
+    docsNote: "Documents issued abroad must be attested by the Saudi embassy and translated into Arabic. We handle both attestation and translation for you.",
+    afterTitle: "After registration: what else is required",
+    after: [
+      { title: "ZATCA", desc: "Zakat, VAT and e-invoicing (FATOORA) registration." },
+      { title: "GOSI", desc: "Social insurance for your employees." },
+      { title: "Qiwa", desc: "Labour platform for contracts and work permits." },
+      { title: "Muqeem", desc: "Residency (Iqama) management for foreign staff." },
+      { title: "Balady", desc: "Municipal licence for your premises." },
+      { title: "Nitaqat", desc: "Saudization targets based on your activity and size." },
+    ],
+    costTitle: "How much does company formation cost?",
+    cost: [
+      "There is no single price. The total depends on your activity, legal structure, number of shareholders, the office you choose and how many visas you need.",
+      "Typical cost items are government fees (MISA licence, Commercial Registration, Chamber of Commerce and municipal licence), document attestation and translation, office rent, and professional fees.",
+      "We give you a written, itemised quote before any work begins, with no hidden charges.",
+    ],
+    timeTitle: "How long does it take?",
+    time: "Timelines depend mainly on how quickly documents are attested abroad and on your activity. Once documents are ready, the Saudi side moves quickly. We give you a realistic schedule at the start and keep you updated at every step.",
+    whyTitle: "Why set up your company with Alaman Ventures",
+    why: [
+      "One team for the whole journey: licence, registration, PRO, VAT and accounting.",
+      "Attestation and translation handled for you, so documents are accepted the first time.",
+      "Office leasing through our real estate team, with Ejar registration.",
+      "A fixed, written quote and one named advisor for your file.",
+    ],
+    faqTitle: "Company formation in Saudi Arabia: FAQs",
+    faqs: [
+      { q: "Can a foreigner own 100% of a company in Saudi Arabia?", a: "Yes, in most activities. With a MISA investment licence, many sectors allow full foreign ownership. A small number of activities are restricted or require a Saudi partner, so we confirm eligibility for your activity before you start." },
+      { q: "What is the minimum capital for an LLC in Saudi Arabia?", a: "Capital requirements depend on your activity and the type of investment licence, and some activities have set minimums. We confirm the exact requirement for your case." },
+      { q: "Do I need a Saudi partner or sponsor?", a: "Not in most activities. Under a MISA licence, foreign investors can usually own the company outright without a local sponsor." },
+      { q: "Do I need to be in Saudi Arabia to set up my company?", a: "Not for most steps: much of the process can be handled through a power of attorney. Some steps, such as opening the bank account, may need your presence, and we tell you exactly when." },
+      { q: "Do I need an office to register a company?", a: "Yes. A registered business address is required for the municipal licence and other registrations. Our real estate team can help you find a suitable office." },
+      { q: "What happens after the company is registered?", a: "You register with ZATCA, GOSI, Qiwa and Muqeem, obtain your municipal licence, open a bank account and apply for visas. We handle these registrations as part of our PRO services." },
+    ],
+    disclaimer: "This guide is general information, reviewed in December 2026. Regulations change, so contact us for advice on your specific case.",
   },
   footer: {
     tagline: "Business setup, PRO, VAT and accounting, real estate, construction, and travel and visa services in Saudi Arabia.",

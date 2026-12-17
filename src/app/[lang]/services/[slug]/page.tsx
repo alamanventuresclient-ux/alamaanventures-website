@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import { breadcrumbLd, getDict, pageMeta, serviceSlugs, type Lang, type ServiceSlug } from "@/i18n";
 import { site } from "@/site";
@@ -58,6 +59,14 @@ export default async function ServicePage({ params }: Props) {
           <div>
             <p className={eyebrowCls}>{p.offeringsTitle}</p>
             <p className="mt-5 text-lg leading-relaxed text-navy-700">{s.intro}</p>
+            {slug === "business-setup" && (
+              <p className="mt-6">
+                <Link href={`/${lang}/company-formation-saudi-arabia/`} className="group inline-flex items-center gap-2 font-semibold text-gold underline-offset-4 hover:underline">
+              {t.formation.linkLabel}
+              <Icon name="arrow" className="size-4 transition-transform group-hover:translate-x-1 rtl:group-hover:-translate-x-1" />
+            </Link>
+              </p>
+            )}
           </div>
           <ul className="grid gap-5 sm:grid-cols-2">
             {s.offerings.map((o) => (
