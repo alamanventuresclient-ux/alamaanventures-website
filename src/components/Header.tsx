@@ -66,7 +66,7 @@ export function Header({ lang, nav }: { lang: Lang; nav: Dict["nav"] }) {
         {nav.skip}
       </a>
       <div className="mx-auto flex h-18 max-w-7xl items-center justify-between gap-6 px-5 lg:px-8">
-        <Link href={`/${lang}/`} aria-label="Al Amaan Ventures" className="shrink-0">
+        <Link href={`/${lang}/`} aria-label="Alaman Ventures" className="shrink-0">
           <Logo lang={lang} light={!solid} />
         </Link>
 

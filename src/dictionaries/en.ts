@@ -1,15 +1,15 @@
 const en = {
-  // SEO: titles <= ~60 chars incl. the " | Al Amaan Ventures" suffix, descriptions 120-160 chars.
+  // SEO: titles <= ~60 chars incl. the " | Alaman Ventures" suffix, descriptions 120-160 chars.
   seo: {
     home: {
-      title: "Company Formation in Saudi Arabia | Al Amaan Ventures",
+      title: "Company Formation in Saudi Arabia | Alaman Ventures",
       description:
         "Set up and grow your business in Saudi Arabia: MISA licensing, commercial registration, business consultancy and office leasing from one Riyadh team.",
     },
     about: {
       title: "About Our Riyadh Business Advisory",
       description:
-        "Al Amaan Ventures is a Riyadh-based partner for investors in Saudi Arabia, bringing business consultancy, company formation and real estate under one roof.",
+        "Alaman Ventures is a Riyadh-based partner for investors in Saudi Arabia, bringing business consultancy, company formation and real estate under one roof.",
     },
     contact: {
       title: "Contact a Business Advisor in Riyadh",
@@ -141,7 +141,7 @@ const en = {
     },
   },
   why: {
-    eyebrow: "Why Al Amaan",
+    eyebrow: "Why Alaman",
     title: "Built on trust, focused on results",
     items: [
       { title: "Local expertise", desc: "Deep knowledge of Saudi regulations, authorities and business culture." },
@@ -181,14 +181,14 @@ const en = {
     title: "One message away from your Commercial Registration.",
     subtitle: "Pick what you need. WhatsApp opens with your message already written, and an advisor replies within one business day. The first consultation is on us.",
     whatsapp: "Chat on WhatsApp",
-    advisor: "Al Amaan advisor",
+    advisor: "Alaman advisor",
     status: "Replies within one business day",
     greeting: "Ahlan! What are you planning to build in the Kingdom?",
     options: [
-      { label: "Set up my company", message: "Hello Al Amaan Ventures, I'd like to set up a company in Saudi Arabia." },
-      { label: "Find an office or property", message: "Hello Al Amaan Ventures, I'm looking for an office or property in Saudi Arabia." },
-      { label: "Get a feasibility study", message: "Hello Al Amaan Ventures, I need a feasibility study / business advice for the Saudi market." },
-      { label: "Something else", message: "Hello Al Amaan Ventures, I have a question about doing business in Saudi Arabia." },
+      { label: "Set up my company", message: "Hello Alaman Ventures, I'd like to set up a company in Saudi Arabia." },
+      { label: "Find an office or property", message: "Hello Alaman Ventures, I'm looking for an office or property in Saudi Arabia." },
+      { label: "Get a feasibility study", message: "Hello Alaman Ventures, I need a feasibility study / business advice for the Saudi market." },
+      { label: "Something else", message: "Hello Alaman Ventures, I have a question about doing business in Saudi Arabia." },
     ],
     emailAlt: "Prefer email?",
   },
@@ -208,7 +208,7 @@ const en = {
     nameMeaning: "Safety; security; peace of mind.",
     storyTitle: "Why we exist",
     story: [
-      "Doing business in a new market should not feel like a risk you take alone. We founded Al Amaan Ventures so investors arriving in Saudi Arabia, and Saudi entrepreneurs building at home, have a partner who makes every step clear and every commitment kept.",
+      "Doing business in a new market should not feel like a risk you take alone. We founded Alaman Ventures so investors arriving in Saudi Arabia, and Saudi entrepreneurs building at home, have a partner who makes every step clear and every commitment kept.",
       "As the Kingdom opens new sectors under Vision 2030, opportunity moves fast and regulations evolve. We bring consultancy, company formation and real estate together, so our clients deal with one team that sees the whole picture and answers for all of it.",
     ],
     glanceTitle: "At a glance",
@@ -280,7 +280,7 @@ const en = {
       "Your target timeline",
     ],
     prepButton: "Send my details on WhatsApp",
-    prepMessage: "Hello Al Amaan Ventures. My business activity: ... / Nationality or parent company country: ... / Office needed (city): ... / Timeline: ...",
+    prepMessage: "Hello Alaman Ventures. My business activity: ... / Nationality or parent company country: ... / Office needed (city): ... / Timeline: ...",
     officeLabel: "Visit us",
     officeTitle: "Our office",
     hoursTitle: "Working hours",
@@ -290,7 +290,7 @@ const en = {
     ],
     appointment: "Office visits are by appointment.",
     map: "Get directions",
-    waMessage: "Hello Al Amaan Ventures, I would like to book a consultation.",
+    waMessage: "Hello Alaman Ventures, I would like to book a consultation.",
     emailSubject: "Consultation enquiry",
   },
   footer: {

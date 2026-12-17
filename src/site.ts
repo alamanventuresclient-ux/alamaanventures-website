@@ -1,7 +1,7 @@
 // All company contact details live here. Values marked TODO are placeholders
 // until the client supplies the real ones.
 export const site = {
-  name: "Al Amaan Ventures",
+  name: "Alaman Ventures",
   nameAr: "الأمان للاستثمار",
   // Vercel sets this at build time to the production domain (the custom domain once added, else *.vercel.app),
   // so canonical/OG/sitemap URLs always point at a live host.
@@ -28,7 +28,7 @@ export const photos: Record<string, { src: string | null; hint: string }> = {
   // Kingdom Centre at golden hour, by Ibrahim Abdullah (Unsplash License): unsplash.com/photos/_UxsPARhtOg
   hero: { src: "https://images.unsplash.com/photo-1694018359679-49465b4c0d61?auto=format&fit=crop&w=2000&q=80", hint: "Modern Riyadh skyline, landscape" },
   about: { src: "https://images.unsplash.com/photo-1573164574572-cb89e39749b4?auto=format&fit=crop&w=1600&q=80", hint: "Advisors meeting a client in a modern office" },
-  office: { src: "https://images.unsplash.com/photo-1758448721205-8465cebc26af?auto=format&fit=crop&w=1600&q=80", hint: "Al Amaan office interior / reception, portrait 4:5" },
+  office: { src: "https://images.unsplash.com/photo-1758448721205-8465cebc26af?auto=format&fit=crop&w=1600&q=80", hint: "Alaman office interior / reception, portrait 4:5" },
   contact: { src: "https://images.unsplash.com/photo-1784637729389-f24e1d2a8b22?auto=format&fit=crop&w=1600&q=80", hint: "Riyadh cityscape, landscape" },
   why: { src: "https://images.unsplash.com/photo-1681505531034-8d67054e07f6?auto=format&fit=crop&w=1600&q=80", hint: "Saudi businessman signing documents / handshake" },
   "business-consultancy": { src: "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=1600&q=80", hint: "Strategy meeting, charts on screen" },
