@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { breadcrumbLd, getDict, pageMeta, type Lang } from "@/i18n";
 import { site, waLink } from "@/site";
+import { posts } from "@/blog/posts";
 import { Icon } from "@/components/Icon";
 import { CTA, JsonLd, PageHero, displayCls } from "@/components/ui";
 
@@ -235,6 +236,20 @@ export default async function CompanyFormationGuide({ params }: PageProps<"/[lan
                 ))}
               </div>
               <p className="mt-8 text-sm text-muted">{f.disclaimer}</p>
+            </section>
+
+            <section>
+              <h2 className={h2}>{t.blog.related}</h2>
+              <ul className="mt-6 divide-y divide-line border-y border-line">
+                {posts.map((p) => (
+                  <li key={p.slug}>
+                    <Link href={`/${lang}/blog/${p.slug}/`} className="group flex items-center justify-between gap-4 py-4 font-semibold text-navy-900 hover:text-gold">
+                      {p[lang].title}
+                      <Icon name="arrow" className="size-4 shrink-0 text-gold transition-transform group-hover:translate-x-1 rtl:group-hover:-translate-x-1" />
+                    </Link>
+                  </li>
+                ))}
+              </ul>
             </section>
           </article>
         </div>

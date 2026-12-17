@@ -20,6 +20,7 @@ export function Footer({ lang, t }: { lang: Lang; t: Dict }) {
           <ul className="mt-4 space-y-3">
             <li><Link className={link} href={`/${lang}/`}>{t.nav.home}</Link></li>
             <li><Link className={link} href={`/${lang}/company-formation-saudi-arabia/`}>{t.formation.title}</Link></li>
+            <li><Link className={link} href={`/${lang}/blog/`}>{t.nav.blog}</Link></li>
             <li><Link className={link} href={`/${lang}/about/`}>{t.nav.about}</Link></li>
             <li><Link className={link} href={`/${lang}/contact/`}>{t.nav.contact}</Link></li>
           </ul>

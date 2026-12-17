@@ -36,10 +36,13 @@ export function Header({ lang, nav }: { lang: Lang; nav: Dict["nav"] }) {
     { href: `/${lang}/`, label: nav.home },
     { href: `/${lang}/#services`, label: nav.services },
     { href: `/${lang}/about/`, label: nav.about },
+    { href: `/${lang}/blog/`, label: nav.blog },
     { href: `/${lang}/contact/`, label: nav.contact },
   ];
   const trim = (p: string) => p.replace(/\/+$/, "");
-  const isActive = (href: string) => !href.includes("#") && trim(pathname) === trim(href);
+  // exact match, except section roots like /blog/ which also stay active on their sub-pages
+  const isActive = (href: string) =>
+    !href.includes("#") && (trim(pathname) === trim(href) || (href !== `/${lang}/` && trim(pathname).startsWith(trim(href))));
 
   const langLink = (
     <Link
