@@ -65,7 +65,7 @@ const en = {
   ],
   servicesSection: {
     eyebrow: "What we do",
-    title: "Three services. One trusted partner.",
+    title: "Everything your business needs in the Kingdom, under one roof.",
     subtitle: "Business setup, property and travel, delivered by one accountable team.",
     learnMore: "Learn more",
   },
