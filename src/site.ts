@@ -31,9 +31,10 @@ export const photos: Record<string, { src: string | null; hint: string }> = {
   office: { src: "https://images.unsplash.com/photo-1758448721205-8465cebc26af?auto=format&fit=crop&w=1600&q=80", hint: "Alaman office interior / reception, portrait 4:5" },
   contact: { src: "https://images.unsplash.com/photo-1784637729389-f24e1d2a8b22?auto=format&fit=crop&w=1600&q=80", hint: "Riyadh cityscape, landscape" },
   why: { src: "https://images.unsplash.com/photo-1681505531034-8d67054e07f6?auto=format&fit=crop&w=1600&q=80", hint: "Saudi businessman signing documents / handshake" },
-  "business-consultancy": { src: "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=1600&q=80", hint: "Strategy meeting, charts on screen" },
-  "company-formation": { src: "https://images.unsplash.com/photo-1746173098013-6ae3c31e073f?auto=format&fit=crop&w=1600&q=80", hint: "Documents, stamp, commercial registration" },
+  "business-setup": { src: "https://images.unsplash.com/photo-1746173098013-6ae3c31e073f?auto=format&fit=crop&w=1600&q=80", hint: "Documents, stamp, commercial registration" },
   "real-estate": { src: "https://images.unsplash.com/photo-1699023654953-ce7fd12741fb?auto=format&fit=crop&w=1600&q=80", hint: "Modern Riyadh office tower or villa exterior" },
+  // Airplane wing at sunset, by Mario Scheibl (Unsplash License): unsplash.com/photos/SlUODFQLzTg
+  travel: { src: "https://images.unsplash.com/photo-1775214593108-5d577e88d219?auto=format&fit=crop&w=1600&q=80", hint: "Airplane wing through window, sunset" },
 };
 
 /** Hero photo sized for the 1200×630 share cards. JPG because the OG renderer can't decode WebP/AVIF. */

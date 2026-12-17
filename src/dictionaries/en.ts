@@ -2,35 +2,35 @@ const en = {
   // SEO: titles <= ~60 chars incl. the " | Alaman Ventures" suffix, descriptions 120-160 chars.
   seo: {
     home: {
-      title: "Company Formation in Saudi Arabia | Alaman Ventures",
+      title: "Business Setup in Saudi Arabia | Alaman Ventures",
       description:
-        "Set up and grow your business in Saudi Arabia: MISA licensing, commercial registration, business consultancy and office leasing from one Riyadh team.",
+        "Company formation, PRO, VAT and accounting, real estate, construction, and travel and visa services in Saudi Arabia, from one trusted team in Riyadh.",
     },
     about: {
       title: "About Our Riyadh Business Advisory",
       description:
-        "Alaman Ventures is a Riyadh-based partner for investors in Saudi Arabia, bringing business consultancy, company formation and real estate under one roof.",
+        "Alaman Ventures is a Riyadh-based partner bringing business setup, PRO services, real estate, construction, and travel and visa services under one roof.",
     },
     contact: {
       title: "Contact a Business Advisor in Riyadh",
       description:
-        "Talk to a Riyadh business advisor on WhatsApp, phone or email. Free first consultation on company formation, MISA licensing and office leasing in KSA.",
+        "Talk to an advisor in Riyadh on WhatsApp, phone or email about company setup, PRO, VAT, property, or travel and visas. Free first consultation.",
     },
     services: {
-      "business-consultancy": {
-        title: "Business Consultancy in Saudi Arabia",
+      "business-setup": {
+        title: "Company Formation & PRO Services in KSA",
         description:
-          "Market entry strategy, feasibility studies and ZATCA, GOSI and Saudization compliance advice for investors and companies doing business in Saudi Arabia.",
-      },
-      "company-formation": {
-        title: "MISA License & Company Formation in KSA",
-        description:
-          "Set up your company in Saudi Arabia end to end: MISA investment license, commercial registration, ZATCA, GOSI and Qiwa registration, bank account and visas.",
+          "Company formation, MISA licence and CR, PRO services, VAT registration and accounting, official translation and document attestation in Saudi Arabia.",
       },
       "real-estate": {
-        title: "Office & Real Estate Services in Riyadh",
+        title: "Real Estate, Leasing & Construction in KSA",
         description:
-          "Office, commercial and residential leasing, property investment advice and property management across Saudi Arabia, including Ejar lease registration.",
+          "Real estate advisory, office and residential leasing, property purchase and sale, and construction projects across Saudi Arabia, with Ejar registration.",
+      },
+      travel: {
+        title: "Flights, Hotels & Visit Visas in Riyadh",
+        description:
+          "Air ticketing, hotel booking and visit visa services for all countries, from Riyadh. One team handles your bookings, documents and visa applications.",
       },
     },
   },
@@ -48,7 +48,7 @@ const en = {
     eyebrow: "Business setup in Saudi Arabia",
     title: "Start, grow and invest in Saudi Arabia with confidence",
     subtitle:
-      "From your first feasibility study to your commercial registration and your office keys, we handle every step so you can focus on building your business.",
+      "From company formation and government paperwork to your office and your next trip, we handle every step so you can focus on building your business.",
     primary: "Talk to an advisor",
     secondary: "Explore our services",
   },
@@ -66,77 +66,78 @@ const en = {
   servicesSection: {
     eyebrow: "What we do",
     title: "Three services. One trusted partner.",
-    subtitle: "Everything you need to establish and expand a business in the Kingdom, delivered by one accountable team.",
+    subtitle: "Business setup, property and travel, delivered by one accountable team.",
     learnMore: "Learn more",
   },
   services: {
-    "business-consultancy": {
-      title: "Business Consultancy",
-      short: "Market entry strategy, feasibility studies and regulatory guidance tailored to the Saudi market.",
+    "business-setup": {
+      title: "Business Setup & PRO Services",
+      short: "Company formation, PRO and government services, VAT and accounting, translation and document attestation.",
       intro:
-        "Entering or scaling in Saudi Arabia means navigating a fast-moving market and a changing regulatory landscape. Our consultants turn that complexity into a clear, actionable plan aligned with Vision 2030 opportunities.",
+        "Starting and running a company in Saudi Arabia means dealing with many authorities, filings and documents. We handle the paperwork end to end, from your licence and commercial registration to monthly VAT returns, so you can focus on your business.",
       offerings: [
-        { title: "Market entry strategy", desc: "Sector analysis, competitor mapping and the right legal structure for your goals." },
-        { title: "Feasibility studies & business plans", desc: "Bank- and investor-ready studies with realistic financial projections." },
-        { title: "Regulatory & compliance advisory", desc: "Guidance on ZATCA, GOSI, Saudization (Nitaqat) and sector licensing." },
-        { title: "Growth & operations advisory", desc: "Process, structure and expansion planning as your business matures." },
+        { title: "Company formation", desc: "MISA investment licence, commercial registration, articles of association and post-registration setup." },
+        { title: "PRO services", desc: "Government transactions handled for you: Iqama, work visas, renewals, Qiwa, Muqeem and Chamber of Commerce." },
+        { title: "VAT & accounting", desc: "ZATCA VAT registration and returns, bookkeeping, Zakat filing and financial statements." },
+        { title: "Translation", desc: "Official Arabic–English translation of contracts, licences, certificates and corporate documents." },
+        { title: "Attestation", desc: "Attestation of educational, commercial and personal documents through the relevant ministries and embassies." },
       ],
       process: [
-        { title: "Discovery", desc: "We learn your goals, sector and timeline." },
-        { title: "Analysis", desc: "We research the market and regulatory requirements." },
-        { title: "Roadmap", desc: "You receive a clear plan with costs and milestones." },
-        { title: "Execution support", desc: "We stay with you as the plan becomes reality." },
-      ],
-      faqs: [
-        { q: "Do you work with businesses already operating in Saudi Arabia?", a: "Yes. We advise both new market entrants and established companies looking to restructure, comply or expand." },
-        { q: "Can your feasibility studies be used for bank financing?", a: "Our studies are prepared to the standard expected by banks, funds and government programs." },
-        { q: "Which sectors do you cover?", a: "We work across trading, services, construction, technology, hospitality and more. Ask us about your sector." },
-      ],
-    },
-    "company-formation": {
-      title: "Company Formation",
-      short: "MISA licensing, commercial registration and every government registration your company needs to operate.",
-      intro:
-        "Setting up a company in Saudi Arabia involves several authorities and a precise sequence of steps. We manage the entire journey, from investment license to bank account, so you can start trading sooner.",
-      offerings: [
-        { title: "MISA investment license", desc: "Preparation and submission of your foreign investment license application." },
-        { title: "Commercial Registration (CR)", desc: "Company name reservation, articles of association and CR issuance." },
-        { title: "Post-registration setup", desc: "Chamber of Commerce, ZATCA (VAT/Zakat), GOSI, Qiwa and Muqeem registrations." },
-        { title: "Bank account, visas & PRO", desc: "Corporate bank account opening, work visas, Iqama and ongoing government relations." },
-      ],
-      process: [
-        { title: "Structure", desc: "We confirm the right entity type and activities." },
+        { title: "Consultation", desc: "We confirm your activity, entity type and the documents you need." },
         { title: "Documents", desc: "We prepare, translate and attest your paperwork." },
-        { title: "Licensing", desc: "We obtain your MISA license and commercial registration." },
-        { title: "Go live", desc: "Registrations, bank account and visas, ready to operate." },
+        { title: "Registration", desc: "We obtain your licence, CR and government registrations." },
+        { title: "Ongoing support", desc: "PRO, VAT and accounting, handled every month." },
       ],
       faqs: [
-        { q: "Can a foreign investor own 100% of a Saudi company?", a: "In most activities, yes. Under a MISA license many sectors allow full foreign ownership. We confirm eligibility for your specific activity." },
-        { q: "How long does company formation take?", a: "Timelines depend on activity and document readiness. We give you a realistic schedule at the start and keep you updated throughout." },
-        { q: "Do I need to be in Saudi Arabia during setup?", a: "Much of the process can be handled on your behalf through a power of attorney. We'll tell you exactly when your presence is required." },
+        { q: "Can a foreign investor own 100% of a Saudi company?", a: "In most activities, yes. Under a MISA licence many sectors allow full foreign ownership. We confirm eligibility for your specific activity." },
+        { q: "Do you handle VAT registration and returns?", a: "Yes. We register your company with ZATCA, keep your books and prepare and file your VAT returns on time." },
+        { q: "Which documents can you attest?", a: "Educational certificates, commercial documents such as powers of attorney and company papers, and personal documents. Tell us the document and the country it is from." },
+        { q: "Do I need to be in Saudi Arabia during setup?", a: "Much of the process can be handled on your behalf through a power of attorney. We tell you exactly when your presence is required." },
       ],
     },
     "real-estate": {
-      title: "Real Estate Services",
-      short: "Office, commercial and residential property: finding, leasing, buying and managing it for you.",
+      title: "Real Estate & Construction",
+      short: "Real estate advisory, leasing, property purchase and sale, and construction projects across the Kingdom.",
       intro:
-        "The right location matters for your licence, your team and your clients. We help companies and investors find, secure and manage property across the Kingdom, with transparent advice at every stage.",
+        "Whether you need an office for your licence, a home for your family or an investment property, the right decision needs local knowledge. We advise, negotiate and manage the whole process, and deliver construction projects from plan to handover.",
       offerings: [
-        { title: "Office & commercial leasing", desc: "Offices that meet licensing requirements, retail units and warehouses." },
-        { title: "Residential leasing", desc: "Homes and serviced apartments for executives and relocating teams." },
-        { title: "Property investment advisory", desc: "Acquisition guidance, due diligence and market insight for investors." },
-        { title: "Property management", desc: "Tenant relations, maintenance coordination and rent collection." },
+        { title: "Real estate advisory", desc: "Market insight, valuations and due diligence before you commit." },
+        { title: "Leasing", desc: "Offices, retail, warehouses and residential units, with Ejar contract registration." },
+        { title: "Property purchase & sale", desc: "We find buyers and sellers, negotiate terms and coordinate the transfer of title." },
+        { title: "Construction", desc: "Building and fit-out projects managed end to end: design, licensed contractors, permits and handover." },
       ],
       process: [
         { title: "Brief", desc: "We understand your budget, location and requirements." },
-        { title: "Shortlist", desc: "We present vetted options and arrange viewings." },
-        { title: "Negotiate", desc: "We secure fair terms and review contracts." },
-        { title: "Handover", desc: "We coordinate Ejar registration, fit-out and move-in." },
+        { title: "Options", desc: "We present vetted properties or a project plan." },
+        { title: "Negotiate", desc: "We secure fair terms and review every contract." },
+        { title: "Handover", desc: "Ejar registration, transfer of title or project handover." },
       ],
       faqs: [
-        { q: "Can you find an office that satisfies my company's licensing needs?", a: "Yes. We shortlist properties that meet the requirements for your commercial registration and municipal licence." },
-        { q: "Do you help with Ejar lease registration?", a: "We coordinate the Ejar registration for leases we arrange, so your contract is properly documented." },
-        { q: "Do you work outside Riyadh?", a: "We support clients in major cities across the Kingdom. Tell us where you need to be." },
+        { q: "Can you find an office that meets my company's licensing needs?", a: "Yes. We shortlist properties that meet the requirements for your commercial registration and municipal licence." },
+        { q: "Do you help with buying and selling property?", a: "Yes. We advise on price, find the right buyer or property, negotiate and coordinate the transfer of title." },
+        { q: "What kind of construction projects do you take on?", a: "Residential and commercial building and fit-out projects. Share your plot or space and we prepare a scope, budget and timeline." },
+      ],
+    },
+    travel: {
+      title: "Travel & Visa Services",
+      short: "Air tickets, hotel bookings and visit visa services for all countries, handled by one team.",
+      intro:
+        "Business trips, family visits and holidays all start with the same paperwork. We book your flights and hotels at competitive rates and prepare your visit visa application for any country, so you travel with everything in order.",
+      offerings: [
+        { title: "Air ticketing", desc: "Flights on all major airlines, for business and leisure, with changes handled for you." },
+        { title: "Hotel booking", desc: "Hotels and serviced apartments worldwide, matched to your budget and itinerary." },
+        { title: "Visit visas, all countries", desc: "Document checklist, application forms, appointments and follow-up for visit visas to any country." },
+      ],
+      process: [
+        { title: "Tell us your trip", desc: "Destination, dates and number of travellers." },
+        { title: "Options & checklist", desc: "Flight and hotel options, plus the visa documents you need." },
+        { title: "Apply & book", desc: "We submit your visa application and confirm your bookings." },
+        { title: "Travel", desc: "Tickets, vouchers and visa ready before you fly." },
+      ],
+      faqs: [
+        { q: "Which countries can you arrange visit visas for?", a: "All countries. Requirements and processing times differ by embassy, so we send you an exact document checklist for your destination." },
+        { q: "Can you guarantee my visa?", a: "No one can: the final decision belongs to the embassy. We make sure your application is complete and correct, which gives it the best chance." },
+        { q: "Do you book travel for companies?", a: "Yes. We handle flights, hotels and visas for business teams as well as individuals and families." },
       ],
     },
   },
@@ -145,7 +146,7 @@ const en = {
     title: "Built on trust, focused on results",
     items: [
       { title: "Local expertise", desc: "Deep knowledge of Saudi regulations, authorities and business culture." },
-      { title: "One accountable team", desc: "Consultancy, formation and real estate, coordinated by one point of contact." },
+      { title: "One accountable team", desc: "Business setup, real estate and travel, coordinated by one point of contact." },
       { title: "Transparent pricing", desc: "Clear scope and fees agreed upfront. No surprises." },
       { title: "Bilingual service", desc: "We work fluently in Arabic and English, in documents and in meetings." },
     ],
@@ -187,7 +188,7 @@ const en = {
     options: [
       { label: "Set up my company", message: "Hello Alaman Ventures, I'd like to set up a company in Saudi Arabia." },
       { label: "Find an office or property", message: "Hello Alaman Ventures, I'm looking for an office or property in Saudi Arabia." },
-      { label: "Get a feasibility study", message: "Hello Alaman Ventures, I need a feasibility study / business advice for the Saudi market." },
+      { label: "Book a flight or visa", message: "Hello Alaman Ventures, I need help with a flight, hotel or visit visa." },
       { label: "Something else", message: "Hello Alaman Ventures, I have a question about doing business in Saudi Arabia." },
     ],
     emailAlt: "Prefer email?",
@@ -209,7 +210,7 @@ const en = {
     storyTitle: "Why we exist",
     story: [
       "Doing business in a new market should not feel like a risk you take alone. We founded Alaman Ventures so investors arriving in Saudi Arabia, and Saudi entrepreneurs building at home, have a partner who makes every step clear and every commitment kept.",
-      "As the Kingdom opens new sectors under Vision 2030, opportunity moves fast and regulations evolve. We bring consultancy, company formation and real estate together, so our clients deal with one team that sees the whole picture and answers for all of it.",
+      "As the Kingdom opens new sectors under Vision 2030, opportunity moves fast and regulations evolve. We bring business setup, real estate and travel services together, so our clients deal with one team that sees the whole picture and answers for all of it.",
     ],
     glanceTitle: "At a glance",
     // TODO: replace bracketed values with the client's real details.
@@ -218,7 +219,7 @@ const en = {
       { label: "Commercial Registration", value: "[CR number]" },
       { label: "Established", value: "[Year]" },
       { label: "Working languages", value: "Arabic · English" },
-      { label: "Practice areas", value: "Consultancy · Company formation · Real estate" },
+      { label: "Practice areas", value: "Business setup · Real estate · Travel & visas" },
       { label: "Coverage", value: "Major cities across the Kingdom" },
     ],
     missionTitle: "Mission",
@@ -244,7 +245,7 @@ const en = {
       },
       {
         name: "[Full name]",
-        role: "Partner, Company Formation & Real Estate",
+        role: "Partner, Business Setup & Real Estate",
         bio: "[Two lines on background: years of experience in the Kingdom, sectors advised, previous roles.]",
         linkedin: "",
       },
@@ -294,7 +295,7 @@ const en = {
     emailSubject: "Consultation enquiry",
   },
   footer: {
-    tagline: "Business consultancy, company formation and real estate services in Saudi Arabia.",
+    tagline: "Business setup, PRO, VAT and accounting, real estate, construction, and travel and visa services in Saudi Arabia.",
     quickLinks: "Quick links",
     servicesTitle: "Services",
     contactTitle: "Get in touch",

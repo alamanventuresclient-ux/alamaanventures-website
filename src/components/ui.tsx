@@ -7,9 +7,9 @@ import { Icon, type IconName } from "./Icon";
 import { Parallax } from "./motion";
 
 export const serviceIcons: Record<ServiceSlug, IconName> = {
-  "business-consultancy": "briefcase",
-  "company-formation": "building",
+  "business-setup": "building",
   "real-estate": "key",
+  travel: "plane",
 };
 
 // Arabic must never get letter-spacing (it breaks letter joining).
@@ -98,7 +98,7 @@ export function ServiceCard({
 }: {
   lang: Lang;
   slug: ServiceSlug;
-  service: { title: string; short: string };
+  service: { title: string; short: string; offerings: { title: string }[] };
   more: string;
   index?: number;
   large?: boolean;
@@ -117,7 +117,15 @@ export function ServiceCard({
           {index !== undefined && <span className="font-display text-4xl text-sand-dark">0{index + 1}</span>}
         </div>
         <h3 className={`mt-6 text-2xl text-navy-900 ${large ? "lg:text-3xl" : ""} ${displayCls}`}>{service.title}</h3>
-        <p className="mt-3 grow leading-relaxed text-muted">{service.short}</p>
+        <p className="mt-3 leading-relaxed text-muted">{service.short}</p>
+        {/* every sub-service at a glance */}
+        <ul className="mt-6 flex grow flex-wrap content-start gap-2">
+          {service.offerings.map((o) => (
+            <li key={o.title} className="rounded-full bg-sand px-3 py-1 text-sm font-semibold text-navy-800">
+              {o.title}
+            </li>
+          ))}
+        </ul>
         <span className="mt-8 inline-flex items-center gap-2 text-sm font-bold text-gold">
           {more}
           <Icon name="arrow" className="size-4 transition-transform duration-300 group-hover:translate-x-1.5 rtl:group-hover:-translate-x-1.5" />

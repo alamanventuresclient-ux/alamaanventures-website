@@ -2,13 +2,12 @@ import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 import { ImageResponse } from "next/og";
 import { ogPhoto, site } from "@/site";
-import { serviceSlugs } from "@/i18n";
-import ar from "@/dictionaries/ar";
 
 export const dynamic = "force-static";
 const size = { width: 1200, height: 630 };
 
-const services = serviceSlugs.map((s) => ar.services[s].title);
+// short labels: the full service titles overflow a 1200px card
+const services = ["تأسيس الأعمال", "العقارات", "السفر والتأشيرات"];
 
 // Satori neither reorders RTL text nor measures joined Arabic glyphs correctly, so the text is pre-shaped into
 // Arabic Presentation Forms-B and reversed for left-to-right drawing.
@@ -39,7 +38,8 @@ function shapeArabic(text: string) {
     }
     const f = FORMS[c];
     if (!f || f[1] === 1) {
-      out.push(c);
+      // non-joining letters (hamza) still need their presentation form: Satori chokes on raw Arabic code points
+      out.push(f ? String.fromCodePoint(f[0]) : c);
       continue;
     }
     const joinsPrev = dual(prev);

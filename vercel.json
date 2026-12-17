@@ -1,0 +1,6 @@
+{
+  "redirects": [
+    { "source": "/:lang(en|ar)/services/company-formation/", "destination": "/:lang/services/business-setup/", "permanent": true },
+    { "source": "/:lang(en|ar)/services/business-consultancy/", "destination": "/:lang/services/business-setup/", "permanent": true }
+  ]
+}

@@ -1,12 +1,11 @@
 import { ImageResponse } from "next/og";
 import { ogPhoto, site } from "@/site";
-import { serviceSlugs } from "@/i18n";
-import en from "@/dictionaries/en";
 
 export const dynamic = "force-static";
 const size = { width: 1200, height: 630 };
 
-const services = serviceSlugs.map((s) => en.services[s].title);
+// short labels: the full service titles overflow a 1200px card
+const services = ["Business Setup & PRO", "Real Estate", "Travel & Visas"];
 
 // English share card, served as /og.png: a real file name so static hosts send image/png.
 export function GET() {

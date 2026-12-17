@@ -7,15 +7,15 @@ export const langs = ["en", "ar"] as const;
 export type Lang = (typeof langs)[number];
 export const isLang = (v: string): v is Lang => (langs as readonly string[]).includes(v);
 
-export const serviceSlugs = ["business-consultancy", "company-formation", "real-estate"] as const;
+export const serviceSlugs = ["business-setup", "real-estate", "travel"] as const;
 export type ServiceSlug = (typeof serviceSlugs)[number];
 
 export const getDict = (lang: Lang) => (lang === "ar" ? ar : en);
 
 // Rendered at build time by app/og.png and app/og-ar.png route handlers.
 const ogImages = {
-  en: { url: "/og.png", width: 1200, height: 630, alt: `${site.name}: company formation, business consultancy and real estate in Saudi Arabia` },
-  ar: { url: "/og-ar.png", width: 1200, height: 630, alt: `${site.nameAr}: تأسيس الشركات واستشارات الأعمال والعقارات في السعودية` },
+  en: { url: "/og.png", width: 1200, height: 630, alt: `${site.name}: business setup, real estate, and travel and visa services in Saudi Arabia` },
+  ar: { url: "/og-ar.png", width: 1200, height: 630, alt: `${site.nameAr}: تأسيس الأعمال والعقارات وخدمات السفر والتأشيرات في السعودية` },
 };
 
 /** Per-page metadata with canonical + hreflang alternates. `path` is "" or "/about/" etc. */
