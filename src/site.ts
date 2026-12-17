@@ -9,9 +9,10 @@ export const site = {
   email: "info@alamaanventures.com", // TODO
   phone: "+966 50 000 0000", // TODO
   whatsapp: "966500000000", // TODO: digits only, with country code
-  addressEn: "Riyadh, Kingdom of Saudi Arabia", // TODO
-  addressAr: "الرياض، المملكة العربية السعودية", // TODO
-  mapUrl: "https://maps.google.com/?q=Riyadh", // TODO
+  addressEn: "Office 28, Floor 3, Alluqmani Business Centre, Souq Al Madina, Al Faili, Al Fath, Al Madinah Al Munawwarah, Saudi Arabia",
+  addressAr: "مكتب 28، الطابق 3، مركز اللقماني للأعمال، سوق المدينة، الفيلي، الفتح، المدينة المنورة، المملكة العربية السعودية", // TODO: confirm Arabic spelling of the building and street names
+  geo: { lat: 24.483001708984375, lng: 39.59672927856445 },
+  mapUrl: "https://www.google.com/maps?q=24.483001708984375,39.59672927856445&z=17",
   social: {
     linkedin: "", // TODO
     x: "", // TODO

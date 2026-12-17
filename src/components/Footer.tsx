@@ -46,8 +46,8 @@ export function Footer({ lang, t }: { lang: Lang; t: Dict }) {
                 <Icon name="phone" className="size-4 shrink-0" /> <span dir="ltr">{site.phone}</span>
               </a>
             </li>
-            <li className="inline-flex items-center gap-2">
-              <Icon name="pin" className="size-4 shrink-0" /> {lang === "ar" ? site.addressAr : site.addressEn}
+            <li className="flex items-start gap-2">
+              <Icon name="pin" className="mt-1 size-4 shrink-0" /> {lang === "ar" ? site.addressAr : site.addressEn}
             </li>
           </ul>
         </div>

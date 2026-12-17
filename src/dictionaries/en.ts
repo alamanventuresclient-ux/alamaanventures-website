@@ -4,17 +4,17 @@ const en = {
     home: {
       title: "Business Setup in Saudi Arabia | Alaman Ventures",
       description:
-        "Company formation, PRO, VAT and accounting, real estate, construction, and travel and visa services in Saudi Arabia, from one trusted team in Riyadh.",
+        "Company formation, PRO, VAT and accounting, real estate, construction, and travel and visa services in Saudi Arabia, from one trusted team in Madinah.",
     },
     about: {
-      title: "About Our Riyadh Business Advisory",
+      title: "About Our Madinah Business Advisory",
       description:
-        "Alaman Ventures is a Riyadh-based partner bringing business setup, PRO services, real estate, construction, and travel and visa services under one roof.",
+        "Alaman Ventures is a Madinah-based partner bringing business setup, PRO services, real estate, construction, and travel and visa services under one roof.",
     },
     contact: {
-      title: "Contact a Business Advisor in Riyadh",
+      title: "Contact a Business Advisor in Madinah",
       description:
-        "Talk to an advisor in Riyadh on WhatsApp, phone or email about company setup, PRO, VAT, property, or travel and visas. Free first consultation.",
+        "Talk to an advisor in Madinah on WhatsApp, phone or email about company setup, PRO, VAT, property, or travel and visas. Free first consultation.",
     },
     services: {
       "business-setup": {
@@ -28,9 +28,9 @@ const en = {
           "Real estate advisory, office and residential leasing, property purchase and sale, and construction projects across Saudi Arabia, with Ejar registration.",
       },
       travel: {
-        title: "Flights, Hotels & Visit Visas in Riyadh",
+        title: "Flights, Hotels & Visit Visas in Madinah",
         description:
-          "Air ticketing, hotel booking and visit visa services for all countries, from Riyadh. One team handles your bookings, documents and visa applications.",
+          "Air ticketing, hotel booking and visit visa services for all countries, from Madinah. One team handles your bookings, documents and visa applications.",
       },
     },
   },
@@ -215,7 +215,7 @@ const en = {
     glanceTitle: "At a glance",
     // TODO: replace bracketed values with the client's real details.
     glance: [
-      { label: "Headquarters", value: "Riyadh, Kingdom of Saudi Arabia" },
+      { label: "Headquarters", value: "Madinah, Kingdom of Saudi Arabia" },
       { label: "Commercial Registration", value: "[CR number]" },
       { label: "Established", value: "[Year]" },
       { label: "Working languages", value: "Arabic · English" },
@@ -269,7 +269,7 @@ const en = {
     nextLabel: "What happens next",
     next: [
       { title: "We reply within one business day", desc: "An advisor reads your message and asks the questions that matter for your case." },
-      { title: "Free consultation", desc: "A call, video meeting or visit to our Riyadh office. We outline your options, costs and timeline." },
+      { title: "Free consultation", desc: "A call, video meeting or visit to our Madinah office. We outline your options, costs and timeline." },
       { title: "A written proposal", desc: "Fixed scope, fixed fee and a realistic schedule. You decide, with no obligation." },
     ],
     prepTitle: "Get a precise answer, faster",

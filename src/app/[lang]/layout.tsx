@@ -53,7 +53,14 @@ export default async function LangLayout({ children, params }: LayoutProps<"/[la
     image: `${site.url}/${lang === "ar" ? "og-ar" : "og"}.png`,
     email: site.email,
     telephone: site.phone,
-    address: { "@type": "PostalAddress", addressLocality: "Riyadh", addressCountry: "SA" },
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: "Office 28, Floor 3, Alluqmani Business Centre, Souq Al Madina, Al Faili, Al Fath",
+      addressLocality: "Madinah",
+      addressCountry: "SA",
+    },
+    geo: { "@type": "GeoCoordinates", latitude: site.geo.lat, longitude: site.geo.lng },
+    hasMap: site.mapUrl,
     areaServed: "SA",
     knowsLanguage: ["en", "ar"],
   };

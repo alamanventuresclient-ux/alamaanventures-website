@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { breadcrumbLd, getDict, pageMeta, type Lang } from "@/i18n";
 import { site, waLink } from "@/site";
 import { Icon, type IconName } from "@/components/Icon";
-import { JsonLd, PageHero, Photo, displayCls, eyebrowCls } from "@/components/ui";
+import { JsonLd, PageHero, displayCls, eyebrowCls } from "@/components/ui";
 
 export async function generateMetadata({ params }: PageProps<"/[lang]/contact">): Promise<Metadata> {
   const lang = (await params).lang as Lang;
@@ -119,7 +119,15 @@ export default async function Contact({ params }: PageProps<"/[lang]/contact">) 
           </div>
 
           <div className="reveal overflow-hidden rounded-[2rem] bg-white ring-1 ring-line">
-            <Photo id="office" alt={c.officeTitle} className="aspect-16/9" />
+            {/* Google Maps embed: no API key needed, loads only when scrolled near */}
+            <iframe
+              title={c.officeTitle}
+              src={`https://maps.google.com/maps?q=${site.geo.lat},${site.geo.lng}&z=17&hl=${lang}&output=embed`}
+              className="block aspect-16/9 w-full border-0 bg-sand"
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+              allowFullScreen
+            />
             <div className="p-8 sm:p-12">
               <p className={eyebrowCls}>{c.officeLabel}</p>
               <h2 className={`mt-3 text-3xl text-navy-900 ${displayCls}`}>{c.officeTitle}</h2>
