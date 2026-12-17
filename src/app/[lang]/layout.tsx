@@ -33,7 +33,7 @@ export async function generateMetadata({ params }: LayoutProps<"/[lang]">): Prom
     metadataBase: new URL(site.url),
     ...pageMeta(lang, "", t.seo.home.title, t.seo.home.description),
     title: { default: t.seo.home.title, template: `%s | ${lang === "ar" ? site.nameAr : site.name}` },
-    icons: { icon: { url: "/icon.svg", type: "image/svg+xml" }, apple: "/apple-touch-icon.png" },
+    icons: { icon: { url: "/icon.png", type: "image/png", sizes: "192x192" }, apple: "/apple-touch-icon.png" },
   };
 }
 
@@ -49,7 +49,7 @@ export default async function LangLayout({ children, params }: LayoutProps<"/[la
     alternateName: site.nameAr,
     description: t.seo.home.description,
     url: `${site.url}/${lang}/`,
-    logo: `${site.url}/icon.svg`,
+    logo: `${site.url}/logo.png`,
     image: `${site.url}/${lang === "ar" ? "og-ar" : "og"}.png`,
     email: site.email,
     telephone: site.phone,

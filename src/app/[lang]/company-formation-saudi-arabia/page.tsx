@@ -45,7 +45,7 @@ export default async function CompanyFormationGuide({ params }: PageProps<"/[lan
       image: `${site.url}/${lang === "ar" ? "og-ar" : "og"}.png`,
       dateModified: reviewed,
       author: { "@type": "Organization", name: site.name, url: `${site.url}/${lang}/` },
-      publisher: { "@type": "Organization", name: site.name, logo: { "@type": "ImageObject", url: `${site.url}/icon.svg` } },
+      publisher: { "@type": "Organization", name: site.name, logo: { "@type": "ImageObject", url: `${site.url}/logo.png` } },
     },
     {
       "@context": "https://schema.org",

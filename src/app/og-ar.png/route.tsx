@@ -5,6 +5,7 @@ import { ogPhoto, site } from "@/site";
 
 export const dynamic = "force-static";
 const size = { width: 1200, height: 630 };
+const logoFile = () => readFile(join(process.cwd(), "public/logo.png"), "base64");
 
 // short labels: the full service titles overflow a 1200px card
 const services = ["تأسيس الأعمال", "العقارات", "السفر والتأشيرات"];
@@ -52,6 +53,7 @@ function shapeArabic(text: string) {
 // Arabic share card, served as /og-ar.png. The bundled OG font has no Arabic, so Noto Sans Arabic Bold (OFL) is loaded from src/fonts: it has every presentation-form glyph (Almarai lacks a quarter of them).
 export async function GET() {
   const font = await readFile(join(process.cwd(), "src/fonts/NotoSansArabic-Bold.ttf"));
+  const logo = `data:image/png;base64,${await logoFile()}`;
   return new ImageResponse(
     (
       <div style={{ width: "100%", height: "100%", display: "flex", position: "relative", background: "#0f1b33", color: "#fff", fontFamily: "Noto Sans Arabic" }}>
@@ -61,11 +63,8 @@ export async function GET() {
         <div style={{ position: "relative", display: "flex", flexDirection: "column", justifyContent: "space-between", alignItems: "flex-end", width: "100%", padding: 72 }}>
           <div style={{ display: "flex", alignItems: "center", gap: 22 }}>
             <div style={{ fontSize: 38 }}>{shapeArabic(site.nameAr)}</div>
-            <svg viewBox="0 0 40 40" width="80" height="80">
-              <rect width="40" height="40" rx="10" fill="#0f1b33" />
-              <path d="M20 8 31 31h-5l-6-13.5L14 31H9Z" fill="#d6ab55" />
-              <path d="M14.5 26h11" stroke="#fff" strokeWidth="2.2" strokeLinecap="round" />
-            </svg>
+            {/* eslint-disable-next-line @next/next/no-img-element -- rendered to PNG by Satori, not a page */}
+            <img src={logo} width={96} height={96} alt="" />
           </div>
           {/* explicit lines: wrapping would put the reversed words in the wrong order */}
           <div style={{ display: "flex", flexDirection: "column", alignItems: "flex-end", gap: 30 }}>

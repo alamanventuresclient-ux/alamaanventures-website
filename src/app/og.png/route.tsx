@@ -1,14 +1,18 @@
+import { readFile } from "node:fs/promises";
+import { join } from "node:path";
 import { ImageResponse } from "next/og";
 import { ogPhoto, site } from "@/site";
 
 export const dynamic = "force-static";
 const size = { width: 1200, height: 630 };
+const logoFile = () => readFile(join(process.cwd(), "public/logo.png"), "base64");
 
 // short labels: the full service titles overflow a 1200px card
 const services = ["Business Setup & PRO", "Real Estate", "Travel & Visas"];
 
 // English share card, served as /og.png: a real file name so static hosts send image/png.
-export function GET() {
+export async function GET() {
+  const logo = `data:image/png;base64,${await logoFile()}`;
   return new ImageResponse(
     (
       <div style={{ width: "100%", height: "100%", display: "flex", position: "relative", background: "#0f1b33", color: "#fff" }}>
@@ -17,11 +21,8 @@ export function GET() {
         <div style={{ position: "absolute", top: 0, left: 0, width: 1200, height: 630, display: "flex", backgroundImage: "linear-gradient(90deg, rgba(0,0,0,0.88) 0%, rgba(0,0,0,0.7) 50%, rgba(0,0,0,0.3) 100%)" }} />
         <div style={{ position: "relative", display: "flex", flexDirection: "column", justifyContent: "space-between", width: "100%", padding: 72 }}>
           <div style={{ display: "flex", alignItems: "center", gap: 22 }}>
-            <svg viewBox="0 0 40 40" width="80" height="80">
-              <rect width="40" height="40" rx="10" fill="#0f1b33" />
-              <path d="M20 8 31 31h-5l-6-13.5L14 31H9Z" fill="#d6ab55" />
-              <path d="M14.5 26h11" stroke="#fff" strokeWidth="2.2" strokeLinecap="round" />
-            </svg>
+            {/* eslint-disable-next-line @next/next/no-img-element -- rendered to PNG by Satori, not a page */}
+            <img src={logo} width={96} height={96} alt="" />
             <div style={{ fontSize: 38 }}>{site.name}</div>
           </div>
           <div style={{ display: "flex", flexDirection: "column", gap: 30 }}>

@@ -43,7 +43,7 @@ export default async function BlogPost({ params }: Props) {
       datePublished: post.date,
       dateModified: post.date,
       author: { "@type": "Organization", name: site.name, url: `${site.url}/${lang}/` },
-      publisher: { "@type": "Organization", name: site.name, logo: { "@type": "ImageObject", url: `${site.url}/icon.svg` } },
+      publisher: { "@type": "Organization", name: site.name, logo: { "@type": "ImageObject", url: `${site.url}/logo.png` } },
     },
     {
       "@context": "https://schema.org",
