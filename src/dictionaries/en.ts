@@ -233,16 +233,22 @@ const en = {
       { title: "Commitment", desc: "One named advisor owns your file from start to finish, and is reachable when you need them." },
       { title: "Precision", desc: "Government files are unforgiving. We check every document twice so yours are accepted the first time." },
     ],
+    founder: {
+      label: "A message from our founder",
+      name: "Ushama Adam Saboowala",
+      role: "Founder & CEO",
+      photo: "/founder_alaman_ventures_Ushama_Adam_Saboowala.webp",
+      message: [
+        "When we chose the name Alaman, we chose a promise. Amān means safety and peace of mind, and that is what every client should feel when they hand us their file.",
+        "Whether you are registering a company, securing a property or arranging travel for your family, the work behind it is detailed and often unfamiliar. Our job is to carry that weight for you: to explain every step plainly, to agree fees before we begin, and to see every matter through to the end.",
+        "From our office in Madinah, we serve investors, entrepreneurs and families across the Kingdom. We measure our success by one thing: clients who return, and who send us the people they trust.",
+      ],
+      signoff: "I look forward to welcoming you.",
+    },
     teamTitle: "Leadership",
     teamSubtitle: "The people accountable for your file.",
     // TODO: real names, roles, bios. Photos are placeholders by design for now.
     team: [
-      {
-        name: "[Full name]",
-        role: "Founder & Managing Director",
-        bio: "[Two lines on background: years of experience in the Kingdom, sectors advised, previous roles.]",
-        linkedin: "", // TODO: profile URL; the link is hidden while empty
-      },
       {
         name: "[Full name]",
         role: "Partner, Business Setup & Real Estate",

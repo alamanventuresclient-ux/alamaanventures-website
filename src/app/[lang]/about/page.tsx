@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import { breadcrumbLd, getDict, pageMeta, type Lang } from "@/i18n";
 import { Icon } from "@/components/Icon";
 import { CTA, JsonLd, PageHero, Photo, SectionHeading, displayCls, eyebrowCls } from "@/components/ui";
@@ -110,12 +111,42 @@ export default async function About({ params }: PageProps<"/[lang]/about">) {
         </div>
       </section>
 
-      {/* Leadership: two profile cards, portrait placeholder until real photos arrive */}
+      {/* Leadership: founder's message, then any other leaders with real details */}
       <section className="bg-sand px-5 py-24 sm:py-32 lg:px-8">
         <div className="mx-auto max-w-7xl">
           <SectionHeading title={a.teamTitle} subtitle={a.teamSubtitle} />
-          <ul className="mt-14 grid gap-8 lg:grid-cols-2">
-            {a.team.map((m) => (
+
+          <figure className="reveal mt-14 grid overflow-hidden rounded-[2rem] bg-white ring-1 ring-line lg:grid-cols-[0.8fr_1.2fr]">
+            <div className="relative aspect-4/5 bg-navy-900 lg:aspect-auto">
+              <Image
+                src={a.founder.photo}
+                alt={`${a.founder.name}, ${a.founder.role}`}
+                fill
+                sizes="(min-width: 1024px) 40vw, 100vw"
+                className="object-cover object-[57%_40%]"
+              />
+            </div>
+            <div className="relative p-8 sm:p-12 lg:p-16">
+              <span className="absolute end-8 top-4 font-serif text-[9rem] leading-none text-gold/15 select-none sm:end-12" aria-hidden="true">
+                &rdquo;
+              </span>
+              <p className={eyebrowCls}>{a.founder.label}</p>
+              <blockquote className="mt-8 space-y-5 text-lg leading-relaxed text-navy-800">
+                {a.founder.message.map((p) => (
+                  <p key={p}>{p}</p>
+                ))}
+                <p className="font-semibold text-navy-900">{a.founder.signoff}</p>
+              </blockquote>
+              <figcaption className="mt-10 border-t border-line pt-6">
+                <p className={`text-2xl text-navy-900 ${displayCls}`}>{a.founder.name}</p>
+                <p className="mt-1 text-sm font-semibold text-gold">{a.founder.role}</p>
+              </figcaption>
+            </div>
+          </figure>
+
+          {/* placeholder entries ("[Full name]") stay hidden until the client supplies real details */}
+          <ul className="mt-8 grid gap-8 empty:hidden lg:grid-cols-2">
+            {a.team.filter((m) => !m.name.startsWith("[")).map((m) => (
               <li key={m.role} className="reveal overflow-hidden rounded-[2rem] bg-white ring-1 ring-line sm:flex">
                 {/* Portrait placeholder */}
                 <div

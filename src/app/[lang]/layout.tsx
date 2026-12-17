@@ -63,6 +63,7 @@ export default async function LangLayout({ children, params }: LayoutProps<"/[la
     hasMap: site.mapUrl,
     areaServed: "SA",
     knowsLanguage: ["en", "ar"],
+    founder: { "@type": "Person", name: t.about.founder.name, jobTitle: t.about.founder.role },
   };
 
   return (
