@@ -3,9 +3,9 @@
 export const site = {
   name: "Alaman Ventures",
   nameAr: "الأمان للاستثمار",
-  // Vercel sets this at build time to the production domain (the custom domain once added, else *.vercel.app),
-  // so canonical/OG/sitemap URLs always point at a live host.
-  url: process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : "https://alamaanventures.vercel.app",
+  // Canonical, Open Graph, sitemap and JSON-LD URLs all use this. The domain must be live on Vercel,
+  // or share previews lose their image.
+  url: "https://alamanventures.com",
   email: "info@alamanventures.com", // TODO: confirm the mailbox exists
   phone: "+966 50 000 0000", // TODO
   whatsapp: "966500000000", // TODO: digits only, with country code
