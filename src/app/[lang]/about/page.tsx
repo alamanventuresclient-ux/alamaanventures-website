@@ -91,7 +91,7 @@ export default async function About({ params }: PageProps<"/[lang]/about">) {
 
       {/* Principles: editorial numbered list */}
       <section className="px-5 py-24 sm:py-32 lg:px-8">
-        <div className="mx-auto grid max-w-7xl gap-14 lg:grid-cols-[0.8fr_1.2fr] lg:gap-24">
+        <div className="mx-auto grid max-w-7xl gap-14 lg:grid-cols-2 lg:gap-24">
           <div className="lg:sticky lg:top-32 lg:self-start">
             <h2 className={`reveal text-4xl text-navy-900 sm:text-5xl lg:text-7xl lg:leading-[1.02] lg:font-bold ${displayCls}`}>{a.valuesTitle}</h2>
           </div>
@@ -116,13 +116,13 @@ export default async function About({ params }: PageProps<"/[lang]/about">) {
         <div className="mx-auto max-w-7xl">
           <SectionHeading title={a.teamTitle} subtitle={a.teamSubtitle} />
 
-          <figure className="reveal mt-14 grid overflow-hidden rounded-[2rem] bg-white ring-1 ring-line lg:grid-cols-[0.8fr_1.2fr]">
+          <figure className="reveal mt-14 grid overflow-hidden rounded-[2rem] bg-white ring-1 ring-line lg:grid-cols-2">
             <div className="relative aspect-4/5 bg-navy-900 lg:aspect-auto">
               <Image
                 src={a.founder.photo}
                 alt={`${a.founder.name}, ${a.founder.role}`}
                 fill
-                sizes="(min-width: 1024px) 40vw, 100vw"
+                sizes="(min-width: 1024px) 50vw, 100vw"
                 className="object-cover object-[54%_30%]"
               />
             </div>
