@@ -1,15 +1,15 @@
 const en = {
-  // SEO: titles <= ~60 chars incl. the " | Alaman Ventures" suffix, descriptions 120-160 chars.
+  // SEO: titles <= ~60 chars incl. the " | Al Aman Ventures" suffix, descriptions 120-160 chars.
   seo: {
     home: {
-      title: "Business Setup in Saudi Arabia | Alaman Ventures",
+      title: "Business Setup in Saudi Arabia | Al Aman Ventures",
       description:
         "Company formation, PRO, VAT and accounting, real estate, construction, and travel and visa services in Saudi Arabia, from one trusted team in Madinah.",
     },
     about: {
       title: "About Our Madinah Business Advisory",
       description:
-        "Alaman Ventures is a Madinah-based partner bringing business setup, PRO services, real estate, construction, and travel and visa services under one roof.",
+        "Al Aman Ventures is a Madinah-based partner bringing business setup, PRO services, real estate, construction, and travel and visa services under one roof.",
     },
     contact: {
       title: "Contact a Business Advisor in Madinah",
@@ -143,7 +143,7 @@ const en = {
     },
   },
   why: {
-    eyebrow: "Why Alaman",
+    eyebrow: "Why Al Aman",
     title: "Built on trust, focused on results",
     items: [
       { title: "Local expertise", desc: "Deep knowledge of Saudi regulations, authorities and business culture." },
@@ -183,14 +183,14 @@ const en = {
     title: "One message away from your Commercial Registration.",
     subtitle: "Pick what you need. WhatsApp opens with your message already written, and an advisor replies within one business day. The first consultation is on us.",
     whatsapp: "Chat on WhatsApp",
-    advisor: "Alaman advisor",
+    advisor: "Al Aman advisor",
     status: "Replies within one business day",
     greeting: "Ahlan! What are you planning to build in the Kingdom?",
     options: [
-      { label: "Set up my company", message: "Hello Alaman Ventures, I'd like to set up a company in Saudi Arabia." },
-      { label: "Find an office or property", message: "Hello Alaman Ventures, I'm looking for an office or property in Saudi Arabia." },
-      { label: "Book a flight or visa", message: "Hello Alaman Ventures, I need help with a flight, hotel or visit visa." },
-      { label: "Something else", message: "Hello Alaman Ventures, I have a question about doing business in Saudi Arabia." },
+      { label: "Set up my company", message: "Hello Al Aman Ventures, I'd like to set up a company in Saudi Arabia." },
+      { label: "Find an office or property", message: "Hello Al Aman Ventures, I'm looking for an office or property in Saudi Arabia." },
+      { label: "Book a flight or visa", message: "Hello Al Aman Ventures, I need help with a flight, hotel or visit visa." },
+      { label: "Something else", message: "Hello Al Aman Ventures, I have a question about doing business in Saudi Arabia." },
     ],
     emailAlt: "Prefer email?",
   },
@@ -210,7 +210,7 @@ const en = {
     nameMeaning: "Safety; security; peace of mind.",
     storyTitle: "Why we exist",
     story: [
-      "Doing business in a new market should not feel like a risk you take alone. We founded Alaman Ventures so investors arriving in Saudi Arabia, and Saudi entrepreneurs building at home, have a partner who makes every step clear and every commitment kept.",
+      "Doing business in a new market should not feel like a risk you take alone. We founded Al Aman Ventures so investors arriving in Saudi Arabia, and Saudi entrepreneurs building at home, have a partner who makes every step clear and every commitment kept.",
       "As the Kingdom opens new sectors under Vision 2030, opportunity moves fast and regulations evolve. We bring business setup, real estate and travel services together, so our clients deal with one team that sees the whole picture and answers for all of it.",
     ],
     glanceTitle: "At a glance",
@@ -240,7 +240,7 @@ const en = {
       role: "Founder & Chairman",
       photo: "/founder_alaman_ventures_Ushama_Adam_Saboowala.jpeg",
       message: [
-        "When we chose the name Alaman, we chose a promise. Amān means safety and peace of mind, and that is what every client should feel when they hand us their file.",
+        "When we chose the name Al Aman, we chose a promise. Amān means safety and peace of mind, and that is what every client should feel when they hand us their file.",
         "Whether you are registering a company, securing a property or arranging travel for your family, the work behind it is detailed and often unfamiliar. Our job is to carry that weight for you: to explain every step plainly, to agree fees before we begin, and to see every matter through to the end.",
         "From our office in Madinah, we serve investors, entrepreneurs and families across the Kingdom. We measure our success by one thing: clients who return, and who send us the people they trust.",
       ],
@@ -288,7 +288,7 @@ const en = {
       "Your target timeline",
     ],
     prepButton: "Send my details on WhatsApp",
-    prepMessage: "Hello Alaman Ventures. My business activity: ... / Nationality or parent company country: ... / Office needed (city): ... / Timeline: ...",
+    prepMessage: "Hello Al Aman Ventures. My business activity: ... / Nationality or parent company country: ... / Office needed (city): ... / Timeline: ...",
     officeLabel: "Visit us",
     officeTitle: "Our office",
     hoursTitle: "Working hours",
@@ -298,7 +298,7 @@ const en = {
     ],
     appointment: "Office visits are by appointment.",
     map: "Get directions",
-    waMessage: "Hello Alaman Ventures, I would like to book a consultation.",
+    waMessage: "Hello Al Aman Ventures, I would like to book a consultation.",
     emailSubject: "Consultation enquiry",
   },
   // Pillar page for the target keyword "company formation in Saudi Arabia".
@@ -314,7 +314,7 @@ const en = {
     updated: "Last reviewed: December 2026",
     linkLabel: "Read our complete guide to company formation in Saudi Arabia",
     startCta: "Start my company setup",
-    startMessage: "Hello Alaman Ventures, I'd like to start company formation in Saudi Arabia.",
+    startMessage: "Hello Al Aman Ventures, I'd like to start company formation in Saudi Arabia.",
     intro: [
       "Saudi Arabia is one of the fastest-moving markets in the world. Under Vision 2030 most sectors are open to foreign investors, and in many activities a foreign company or individual can own 100% of a Saudi entity.",
       "Setting up still means working with several authorities in the right order. This guide explains who needs which licence, which legal structure fits, the documents you will need and what happens after registration, so you know what to expect before you start.",
@@ -371,7 +371,7 @@ const en = {
     ],
     timeTitle: "How long does it take?",
     time: "Timelines depend mainly on how quickly documents are attested abroad and on your activity. Once documents are ready, the Saudi side moves quickly. We give you a realistic schedule at the start and keep you updated at every step.",
-    whyTitle: "Why set up your company with Alaman Ventures",
+    whyTitle: "Why set up your company with Al Aman Ventures",
     why: [
       "One team for the whole journey: licence, registration, PRO, VAT and accounting.",
       "Attestation and translation handled for you, so documents are accepted the first time.",

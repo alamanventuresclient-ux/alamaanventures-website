@@ -76,7 +76,7 @@ export const posts: Post[] = [
           ],
         },
         {
-          h: "How Alaman Ventures helps",
+          h: "How Al Aman Ventures helps",
           p: [
             "We check your activity and eligibility, prepare and attest your documents, file the MISA application, and carry your file through to Commercial Registration and the registrations that follow. You deal with one advisor from start to finish.",
           ],
