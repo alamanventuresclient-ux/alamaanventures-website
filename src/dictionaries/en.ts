@@ -23,7 +23,7 @@ const en = {
           "Company formation, MISA licence and CR, PRO services, VAT registration and accounting, official translation and document attestation in Saudi Arabia.",
       },
       "real-estate": {
-        title: "Real Estate, Leasing & Construction in KSA",
+        title: "Property, Leasing & Construction in KSA",
         description:
           "Real estate advisory, office and residential leasing, property purchase and sale, and construction projects across Saudi Arabia, with Ejar registration.",
       },
