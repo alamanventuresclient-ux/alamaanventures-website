@@ -2,7 +2,7 @@
 // until the client supplies the real ones.
 export const site = {
   name: "Al Aman Ventures",
-  nameAr: "الأمان للاستثمار",
+  nameAr: "شركة الأمان فينتشرز",
   // Canonical, Open Graph, sitemap and JSON-LD URLs all use this. The domain must be live on Vercel,
   // or share previews lose their image.
   url: "https://alamanventures.com",
