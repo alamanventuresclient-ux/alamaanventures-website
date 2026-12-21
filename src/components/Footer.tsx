@@ -2,6 +2,7 @@ import Link from "next/link";
 import { serviceSlugs, type Lang } from "@/i18n";
 import type { Dict } from "@/dictionaries/en";
 import { site } from "@/site";
+import { localPages } from "@/madinah/pages";
 import { Icon } from "./Icon";
 import { Logo } from "./Logo";
 
@@ -10,7 +11,7 @@ export function Footer({ lang, t }: { lang: Lang; t: Dict }) {
   const link = "text-slate-300 transition-colors hover:text-gold-soft";
   return (
     <footer className="bg-navy-950 px-5 pt-16 pb-8 text-sm lg:px-8">
-      <div className="mx-auto grid max-w-7xl gap-12 md:grid-cols-2 lg:grid-cols-4">
+      <div className="mx-auto grid max-w-7xl gap-12 md:grid-cols-2 lg:grid-cols-5">
         <div>
           <Logo lang={lang} light />
           <p className="mt-5 max-w-xs leading-relaxed text-slate-400">{t.footer.tagline}</p>
@@ -31,6 +32,16 @@ export function Footer({ lang, t }: { lang: Lang; t: Dict }) {
             {serviceSlugs.map((s) => (
               <li key={s}>
                 <Link className={link} href={`/${lang}/services/${s}/`}>{t.services[s].title}</Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+        <div>
+          <h2 className={heading}>{t.footer.madinahTitle}</h2>
+          <ul className="mt-4 space-y-3">
+            {localPages.map((p) => (
+              <li key={p.slug}>
+                <Link className={link} href={`/${lang}/${p.slug}/`}>{p[lang].label}</Link>
               </li>
             ))}
           </ul>

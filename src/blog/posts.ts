@@ -15,113 +15,110 @@ export type Post = { slug: string; date: string } & Record<Lang, PostContent>;
 export const posts: Post[] = [
   {
     slug: "misa-licence-saudi-arabia",
-    date: "2026-12-17",
+    date: "2026-12-21",
     en: {
-      title: "MISA Licence in Saudi Arabia: Requirements and Process",
+      title: "MISA License in Saudi Arabia: 2026 Registration Guide",
       description:
-        "What the MISA investment licence is, who needs one, the documents required and how the application works, explained for foreign investors in Saudi Arabia.",
+        "The MISA license is now MISA investment registration. Who must register, the documents required and how the process works for foreign investors in Saudi Arabia.",
       excerpt:
-        "Every foreign-owned company in Saudi Arabia starts with an investment licence from the Ministry of Investment. Here is what it is, who needs it and how to prepare.",
+        "Since February 2025 the MISA license has been replaced by an Investment Registration Certificate. Here is what changed, who needs it and how to prepare.",
       sections: [
         {
-          h: "What is a MISA licence?",
+          h: "From MISA license to MISA registration",
           p: [
-            "The MISA licence is the investment licence issued by the Ministry of Investment of Saudi Arabia (MISA, formerly SAGIA). It authorises a foreign company or individual to invest in the Kingdom and carry out a specific business activity.",
-            "Without it, a foreign investor cannot register a company with the Ministry of Commerce. It is the first official step of foreign company formation in Saudi Arabia.",
+            "For years, every foreign investor in Saudi Arabia started with a MISA license, the investment license issued by the Ministry of Investment (MISA, formerly SAGIA).",
+            "The updated Investment Law, in force since February 2025, replaced that license with a registration. Foreign investors now register their investment with MISA and receive an Investment Registration Certificate. Existing licenses are being converted to the new certificate.",
+            "Many people still search for a \"MISA license\", and the term is still widely used. In practice it now means MISA investment registration.",
           ],
         },
         {
-          h: "Who needs a MISA licence?",
+          h: "Who needs MISA registration?",
           p: [
-            "Any company with foreign ownership needs a MISA licence, whether the foreign shareholder owns all of the company or a smaller share. This applies to new limited liability companies, branches of foreign companies and joint stock companies with foreign shareholders.",
-            "Saudi citizens, and in most cases GCC nationals, invest without a MISA licence and register directly with the Ministry of Commerce.",
+            "Foreign investors register their investment with MISA before registering their company with the Ministry of Commerce. This covers foreign companies and foreign individuals, whether they own all of the Saudi company or a share of it.",
+            "Saudi citizens register directly with the Ministry of Commerce. How the rules apply to GCC nationals depends on the case, so we confirm it before you start.",
           ],
         },
         {
-          h: "Licence categories",
+          h: "Activities and restrictions",
           p: [
-            "The licence is issued for a specific activity, so choosing the right one matters. Categories cover areas such as services, trading, industry and professional activities, along with specialised licences such as those for entrepreneurs and regional headquarters.",
-            "Some activities carry extra conditions, for example on capital, Saudi partners or approvals from another authority. Confirming these before you apply avoids rejected applications and wasted fees.",
+            "Most activities are open to foreign investment. MISA keeps a list of excluded activities that are closed or restricted for foreign investors, and some activities carry extra conditions, such as minimum capital, a Saudi partner or approval from another authority.",
+            "Confirming your activity and its ISIC code before you apply avoids a rejected application.",
           ],
         },
         {
           h: "Documents required",
-          p: ["Requirements vary by activity, but most applications from a foreign company include:"],
+          p: ["Requirements vary by activity, but most registrations by a foreign company include:"],
           list: [
             "Commercial registration or certificate of incorporation of the parent company",
             "Articles of association of the parent company",
             "Board resolution approving the investment and appointing the manager",
             "Latest audited financial statements of the parent company",
             "Passport copy of the appointed manager",
-            "Power of attorney for the person handling the application",
+            "Power of attorney for the person handling the registration",
           ],
           after:
             "Documents issued outside Saudi Arabia must be apostilled (if the issuing country is a member of the Apostille Convention) or legalised through the Saudi embassy, and translated into Arabic.",
         },
         {
-          h: "How the application works",
+          h: "How the registration works",
           list: [
-            "Confirm the activity, its ISIC code and whether it is open to foreign ownership",
+            "Confirm the activity, its ISIC code and whether it is open to foreign investment",
             "Prepare, apostille or legalise, and translate the documents",
-            "Submit the application through the MISA online portal",
+            "Submit the registration through MISA's online services",
             "Answer any questions or additional requests from MISA",
-            "Pay the licence fee and receive the licence",
-            "Use the licence to register your company and obtain the Commercial Registration",
+            "Receive your Investment Registration Certificate",
+            "Register your company with the Ministry of Commerce and obtain the Commercial Registration",
           ],
-        },
-        {
-          h: "Fees and renewal",
-          p: [
-            "MISA charges a licence fee, and the licence must stay valid and be renewed for the company to keep operating. Fees and validity periods depend on the licence type and are updated by MISA from time to time, so we confirm the current figures when we prepare your quote.",
-          ],
+          after: "Government charges are set by the authorities and change from time to time. We confirm the current figures in your quote.",
         },
         {
           h: "How Al Aman Ventures helps",
           p: [
-            "We check your activity and eligibility, prepare and attest your documents, file the MISA application, and carry your file through to Commercial Registration and the registrations that follow. You deal with one advisor from start to finish.",
+            "We check your activity and eligibility, prepare and attest your documents, file your MISA registration, and carry your file through to Commercial Registration and the registrations that follow. You deal with one advisor from start to finish.",
           ],
         },
       ],
       faqs: [
         {
-          q: "How long does a MISA licence take?",
-          a: "Once complete, correctly attested documents are submitted, the application itself moves quickly. Most delays come from preparing and attesting documents abroad, which is why we start there.",
+          q: "Is the MISA license still required in Saudi Arabia?",
+          a: "Not in its old form. Since February 2025 foreign investors register their investment with MISA and receive an Investment Registration Certificate instead of a license.",
         },
         {
-          q: "Can an individual get a MISA licence, or only companies?",
-          a: "Both foreign companies and foreign individuals can apply. The documents differ: individuals provide personal documents instead of parent company papers.",
+          q: "Can an individual register with MISA, or only companies?",
+          a: "Both foreign companies and foreign individuals can register. Individuals provide personal documents instead of parent company papers.",
         },
         {
-          q: "Do I still need a Commercial Registration after the MISA licence?",
-          a: "Yes. The MISA licence permits the investment; the Commercial Registration from the Ministry of Commerce creates the company. You need both.",
+          q: "Do I still need a Commercial Registration after MISA registration?",
+          a: "Yes. MISA registration records the investment; the Commercial Registration from the Ministry of Commerce creates the company. You need both.",
         },
       ],
     },
     ar: {
-      title: "ترخيص وزارة الاستثمار في السعودية: المتطلبات والإجراءات",
+      title: "ترخيص وزارة الاستثمار في السعودية: دليل التسجيل 2026",
       description:
-        "ما هو ترخيص الاستثمار من وزارة الاستثمار، ومن يحتاجه، والمستندات المطلوبة، وكيف يتم تقديم الطلب، بشرح مبسّط للمستثمرين الأجانب في السعودية.",
-      excerpt: "تبدأ كل شركة مملوكة لأجانب في السعودية بترخيص استثمار من وزارة الاستثمار. إليك ما هو، ومن يحتاجه، وكيف تستعد له.",
+        "حلّ التسجيل لدى وزارة الاستثمار محل ترخيص الاستثمار. من يلزمه التسجيل، والمستندات المطلوبة، وكيف تسير الإجراءات للمستثمرين الأجانب في السعودية.",
+      excerpt: "منذ فبراير 2025 حلّت شهادة تسجيل الاستثمار محل ترخيص وزارة الاستثمار. إليك ما الذي تغيّر، ومن يحتاجها، وكيف تستعد لها.",
       sections: [
         {
-          h: "ما هو ترخيص وزارة الاستثمار؟",
+          h: "من ترخيص الاستثمار إلى تسجيل الاستثمار",
           p: [
-            "ترخيص وزارة الاستثمار هو الترخيص الذي تصدره وزارة الاستثمار السعودية (الهيئة العامة للاستثمار سابقًا)، ويخوّل الشركة أو الفرد الأجنبي الاستثمار في المملكة وممارسة نشاط تجاري محدد.",
-            "ولا يمكن للمستثمر الأجنبي تسجيل شركة لدى وزارة التجارة دونه، فهو الخطوة الرسمية الأولى في تأسيس الشركات الأجنبية في السعودية.",
+            "لسنوات، كانت بداية كل مستثمر أجنبي في السعودية ترخيص وزارة الاستثمار (الهيئة العامة للاستثمار سابقًا).",
+            "ثم حلّ نظام الاستثمار المحدَّث، الساري منذ فبراير 2025، محل هذا الترخيص بنظام التسجيل. فأصبح المستثمر الأجنبي يسجّل استثماره لدى وزارة الاستثمار ويحصل على شهادة تسجيل استثمار، وتُحوَّل التراخيص القائمة إلى الشهادة الجديدة.",
+            "وما زال كثيرون يبحثون عن «ترخيص وزارة الاستثمار»، والمقصود به اليوم عمليًا التسجيل لدى الوزارة.",
           ],
         },
         {
-          h: "من يحتاج إلى ترخيص وزارة الاستثمار؟",
+          h: "من يحتاج إلى التسجيل لدى وزارة الاستثمار؟",
           p: [
-            "تحتاج كل شركة فيها ملكية أجنبية إلى ترخيص استثمار، سواء امتلك الشريك الأجنبي الشركة كلها أو حصة منها. وينطبق ذلك على الشركات ذات المسؤولية المحدودة الجديدة، وفروع الشركات الأجنبية، وشركات المساهمة التي فيها شركاء أجانب.",
-            "أما المواطنون السعوديون، وفي أغلب الحالات مواطنو دول الخليج، فيستثمرون دون ترخيص استثمار ويسجّلون مباشرة لدى وزارة التجارة.",
+            "يسجّل المستثمر الأجنبي استثماره لدى وزارة الاستثمار قبل تسجيل شركته لدى وزارة التجارة، سواء كان شركة أو فردًا، وسواء امتلك الشركة السعودية كلها أو حصة منها.",
+            "أما المواطن السعودي فيسجّل مباشرةً لدى وزارة التجارة. ويختلف تطبيق الأحكام على مواطني دول الخليج بحسب الحالة، لذلك نؤكدها لك قبل البدء.",
           ],
         },
         {
-          h: "فئات التراخيص",
+          h: "الأنشطة والقيود",
           p: [
-            "يصدر الترخيص لنشاط محدد، لذا فاختيار الفئة الصحيحة مهم. وتشمل الفئات مجالات مثل الخدمات والتجارة والصناعة والأنشطة المهنية، إلى جانب تراخيص متخصصة مثل تراخيص رواد الأعمال والمقرات الإقليمية.",
-            "وبعض الأنشطة لها شروط إضافية، مثل رأس المال أو الشريك السعودي أو موافقات جهات أخرى. والتأكد منها قبل التقديم يجنّبك رفض الطلب وهدر الرسوم.",
+            "أغلب الأنشطة متاحة للاستثمار الأجنبي. وتحتفظ وزارة الاستثمار بقائمة أنشطة مستثناة مغلقة أو مقيّدة أمام المستثمر الأجنبي، ولبعض الأنشطة شروط إضافية مثل حد أدنى لرأس المال أو شريك سعودي أو موافقة جهة أخرى.",
+            "والتأكد من نشاطك ورمزه (ISIC) قبل التقديم يجنّبك رفض الطلب.",
           ],
         },
         {
@@ -133,47 +130,42 @@ export const posts: Post[] = [
             "قرار مجلس الإدارة بالموافقة على الاستثمار وتعيين المدير",
             "آخر قوائم مالية مدققة للشركة الأم",
             "صورة جواز سفر المدير المعيّن",
-            "وكالة للشخص الذي يتولى تقديم الطلب",
+            "وكالة للشخص الذي يتولى التسجيل",
           ],
           after:
             "يجب توثيق المستندات الصادرة خارج السعودية بالأبوستيل (إذا كانت دولة الإصدار عضوًا في اتفاقية الأبوستيل) أو تصديقها من السفارة السعودية، ثم ترجمتها إلى العربية.",
         },
         {
-          h: "كيف يتم تقديم الطلب",
+          h: "كيف يتم التسجيل",
           list: [
-            "تأكيد النشاط ورمزه (ISIC) وإتاحته للتملك الأجنبي",
+            "تأكيد النشاط ورمزه (ISIC) وإتاحته للاستثمار الأجنبي",
             "تجهيز المستندات وتوثيقها أو تصديقها وترجمتها",
-            "تقديم الطلب عبر بوابة وزارة الاستثمار الإلكترونية",
+            "تقديم التسجيل عبر الخدمات الإلكترونية لوزارة الاستثمار",
             "الرد على أي استفسارات أو طلبات إضافية من الوزارة",
-            "سداد رسوم الترخيص واستلامه",
-            "استخدام الترخيص لتسجيل الشركة واستخراج السجل التجاري",
+            "استلام شهادة تسجيل الاستثمار",
+            "تسجيل الشركة لدى وزارة التجارة واستخراج السجل التجاري",
           ],
-        },
-        {
-          h: "الرسوم والتجديد",
-          p: [
-            "تفرض وزارة الاستثمار رسومًا على الترخيص، ويجب أن يبقى ساريًا ويُجدَّد لتستمر الشركة في العمل. وتختلف الرسوم ومدة الصلاحية حسب نوع الترخيص وتحدّثها الوزارة من وقت لآخر، لذا نؤكد لك الأرقام الحالية عند إعداد عرض السعر.",
-          ],
+          after: "تحدد الجهات الحكومية رسومها وتحدّثها من وقت لآخر، ونؤكد لك الأرقام الحالية في عرض السعر.",
         },
         {
           h: "كيف تساعدك شركة الأمان فينشرز",
           p: [
-            "نتحقق من نشاطك وأهليتك، ونجهّز مستنداتك ونوثّقها، ونقدّم طلب الترخيص، ونتابع ملفك حتى السجل التجاري والتسجيلات التي تليه، مع مستشار واحد من البداية حتى النهاية.",
+            "نتحقق من نشاطك وأهليتك، ونجهّز مستنداتك ونوثّقها، ونقدّم تسجيلك لدى وزارة الاستثمار، ونتابع ملفك حتى السجل التجاري والتسجيلات التي تليه، مع مستشار واحد من البداية حتى النهاية.",
           ],
         },
       ],
       faqs: [
         {
-          q: "كم يستغرق ترخيص وزارة الاستثمار؟",
-          a: "بعد تقديم مستندات مكتملة وموثّقة بشكل صحيح تسير معالجة الطلب بسرعة، وأغلب التأخير يأتي من تجهيز المستندات وتوثيقها في الخارج، ولهذا نبدأ بها.",
+          q: "هل ما زال ترخيص وزارة الاستثمار مطلوبًا؟",
+          a: "ليس بصيغته القديمة. منذ فبراير 2025 يسجّل المستثمر الأجنبي استثماره لدى وزارة الاستثمار ويحصل على شهادة تسجيل استثمار بدلًا من الترخيص.",
         },
         {
-          q: "هل يمكن للأفراد الحصول على الترخيص أم للشركات فقط؟",
-          a: "يمكن للشركات والأفراد الأجانب التقديم، وتختلف المستندات: إذ يقدّم الأفراد مستنداتهم الشخصية بدلًا من أوراق الشركة الأم.",
+          q: "هل يمكن للأفراد التسجيل لدى وزارة الاستثمار أم للشركات فقط؟",
+          a: "يمكن للشركات والأفراد الأجانب التسجيل، ويقدّم الأفراد مستنداتهم الشخصية بدلًا من أوراق الشركة الأم.",
         },
         {
-          q: "هل أحتاج إلى سجل تجاري بعد ترخيص الاستثمار؟",
-          a: "نعم. ترخيص الاستثمار يسمح بالاستثمار، والسجل التجاري من وزارة التجارة هو ما يُنشئ الشركة، وتحتاج إلى الاثنين.",
+          q: "هل أحتاج إلى سجل تجاري بعد التسجيل لدى وزارة الاستثمار؟",
+          a: "نعم. التسجيل لدى وزارة الاستثمار يثبت الاستثمار، والسجل التجاري من وزارة التجارة هو ما يُنشئ الشركة، وتحتاج إلى الاثنين.",
         },
       ],
     },
@@ -190,7 +182,7 @@ export const posts: Post[] = [
         {
           h: "Two routes into the Saudi market",
           p: [
-            "Foreign investors setting up in Saudi Arabia usually choose between a limited liability company (LLC) and a branch of their existing foreign company. Both need a MISA licence and a Commercial Registration, but they differ in liability, flexibility and how closely the parent company is involved.",
+            "Foreign investors setting up in Saudi Arabia usually choose between a limited liability company (LLC) and a branch of their existing foreign company. Both need MISA registration and a Commercial Registration, but they differ in liability, flexibility and how closely the parent company is involved.",
           ],
         },
         {
@@ -239,7 +231,7 @@ export const posts: Post[] = [
         },
         {
           q: "Which is faster to set up?",
-          a: "Timelines are similar, because both need a MISA licence and a Commercial Registration. The biggest factor is how quickly the parent company's documents are attested and translated.",
+          a: "Timelines are similar, because both need MISA registration and a Commercial Registration. The biggest factor is how quickly the parent company's documents are attested and translated.",
         },
       ],
     },
@@ -252,7 +244,7 @@ export const posts: Post[] = [
         {
           h: "مساران لدخول السوق السعودي",
           p: [
-            "يختار المستثمرون الأجانب عادةً بين تأسيس شركة ذات مسؤولية محدودة أو فتح فرع لشركتهم الأجنبية القائمة. ويحتاج كلاهما إلى ترخيص استثمار وسجل تجاري، لكنهما يختلفان في المسؤولية والمرونة ومدى ارتباط الشركة الأم.",
+            "يختار المستثمرون الأجانب عادةً بين تأسيس شركة ذات مسؤولية محدودة أو فتح فرع لشركتهم الأجنبية القائمة. ويحتاج كلاهما إلى تسجيل استثمار لدى وزارة الاستثمار وسجل تجاري، لكنهما يختلفان في المسؤولية والمرونة ومدى ارتباط الشركة الأم.",
           ],
         },
         {
@@ -301,7 +293,7 @@ export const posts: Post[] = [
         },
         {
           q: "أيهما أسرع في التأسيس؟",
-          a: "المدة متقاربة لأن كليهما يحتاج إلى ترخيص استثمار وسجل تجاري، والعامل الأهم هو سرعة توثيق مستندات الشركة الأم وترجمتها.",
+          a: "المدة متقاربة لأن كليهما يحتاج إلى تسجيل استثمار وسجل تجاري، والعامل الأهم هو سرعة توثيق مستندات الشركة الأم وترجمتها.",
         },
       ],
     },

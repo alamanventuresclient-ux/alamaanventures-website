@@ -8,7 +8,7 @@ import { CTA, JsonLd, PageHero, displayCls } from "@/components/ui";
 
 // Pillar page for "company formation in Saudi Arabia" / "تأسيس شركة في السعودية".
 const path = "/company-formation-saudi-arabia/";
-const reviewed = "2026-12-17"; // keep in step with `formation.updated` in the dictionaries
+const reviewed = "2026-12-21"; // keep in step with `formation.updated` in the dictionaries
 
 export async function generateMetadata({ params }: PageProps<"/[lang]/company-formation-saudi-arabia">): Promise<Metadata> {
   const lang = (await params).lang as Lang;

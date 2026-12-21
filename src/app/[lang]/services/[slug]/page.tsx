@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { breadcrumbLd, getDict, pageMeta, serviceSlugs, type Lang, type ServiceSlug } from "@/i18n";
 import { site } from "@/site";
+import { localPages } from "@/madinah/pages";
 import { Icon } from "@/components/Icon";
 import { CTA, JsonLd, PageHero, SectionHeading, ServiceCard, eyebrowCls } from "@/components/ui";
 
@@ -67,6 +68,18 @@ export default async function ServicePage({ params }: Props) {
             </Link>
               </p>
             )}
+            <ul className="mt-6 space-y-2">
+              {localPages
+                .filter((x) => x.service === slug)
+                .map((x) => (
+                  <li key={x.slug}>
+                    <Link href={`/${lang}/${x.slug}/`} className="group inline-flex items-center gap-2 font-semibold text-navy-900 underline-offset-4 hover:text-gold hover:underline">
+                      {x[lang].label}
+                      <Icon name="arrow" className="size-4 text-gold transition-transform group-hover:translate-x-1 rtl:group-hover:-translate-x-1" />
+                    </Link>
+                  </li>
+                ))}
+            </ul>
           </div>
           <ul className="grid gap-5 sm:grid-cols-2">
             {s.offerings.map((o) => (
