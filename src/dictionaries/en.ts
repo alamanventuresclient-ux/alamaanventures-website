@@ -77,7 +77,7 @@ const en = {
       intro:
         "Starting and running a company in Saudi Arabia means dealing with many authorities, filings and documents. We handle the paperwork end to end, from your licence and commercial registration to monthly VAT returns, so you can focus on your business.",
       offerings: [
-        { title: "Company formation", desc: "MISA investment licence, commercial registration, articles of association and post-registration setup." },
+        { title: "Company formation", desc: "End to end, from your MISA investment licence and commercial registration to activating all your government portals and opening your company bank account." },
         { title: "PRO services", desc: "Government transactions handled for you: Iqama, work visas, renewals, Qiwa, Muqeem and Chamber of Commerce." },
         { title: "VAT & accounting", desc: "ZATCA VAT registration and returns, bookkeeping, Zakat filing and financial statements." },
         { title: "Translation", desc: "Official Arabic–English translation of contracts, licences, certificates and corporate documents." },
