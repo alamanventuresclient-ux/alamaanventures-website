@@ -57,12 +57,12 @@ const en = {
     title: "Government platforms we work with every day",
     items: ["MISA", "Ministry of Commerce", "ZATCA", "GOSI", "Qiwa", "Muqeem", "Ejar"],
   },
-  // TODO: placeholder figures, replace with the client's real numbers before launch.
+  // Facts about the offer itself, not track-record claims: 3 categories, 12 offerings (sum of services.*.offerings).
   stats: [
-    { value: "500+", label: "Companies set up" },
-    { value: "12+", label: "Years in the Kingdom" },
-    { value: "30+", label: "Nationalities served" },
-    { value: "3", label: "Services, one team" },
+    { value: "3", label: "Service areas" },
+    { value: "12", label: "Services under one roof" },
+    { value: "2", label: "Languages: Arabic & English" },
+    { value: "1", label: "Point of contact per client" },
   ],
   servicesSection: {
     eyebrow: "What we do",
