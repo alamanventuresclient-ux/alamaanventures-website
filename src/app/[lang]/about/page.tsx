@@ -117,27 +117,27 @@ export default async function About({ params }: PageProps<"/[lang]/about">) {
           <SectionHeading title={a.teamTitle} subtitle={a.teamSubtitle} />
 
           <figure className="reveal mt-14 grid overflow-hidden rounded-[2rem] bg-white ring-1 ring-line lg:grid-cols-2">
-            <div className="relative aspect-4/5 bg-navy-900 lg:aspect-auto">
+            <div className="relative aspect-video bg-navy-900 lg:aspect-auto">
               <Image
                 src={a.founder.photo}
                 alt={`${a.founder.name}, ${a.founder.role}`}
                 fill
                 sizes="(min-width: 1024px) 50vw, 100vw"
-                className="object-cover object-[54%_30%]"
+                className="object-cover object-[42%_30%]"
               />
             </div>
-            <div className="relative p-8 sm:p-12 lg:p-16">
+            <div className="relative p-8 sm:p-10 lg:p-12">
               <span className="absolute end-8 top-4 font-serif text-[9rem] leading-none text-gold/15 select-none sm:end-12" aria-hidden="true">
                 &rdquo;
               </span>
               <p className={eyebrowCls}>{a.founder.label}</p>
-              <blockquote className="mt-8 space-y-5 text-lg leading-relaxed text-navy-800">
+              <blockquote className="mt-6 space-y-4 text-base leading-relaxed text-navy-800">
                 {a.founder.message.map((p) => (
                   <p key={p}>{p}</p>
                 ))}
                 <p className="font-semibold text-navy-900">{a.founder.signoff}</p>
               </blockquote>
-              <figcaption className="mt-10 border-t border-line pt-6">
+              <figcaption className="mt-6 border-t border-line pt-5">
                 <p className={`text-2xl text-navy-900 ${displayCls}`}>{a.founder.name}</p>
                 <p className="mt-1 text-sm font-semibold text-gold">{a.founder.role}</p>
               </figcaption>
