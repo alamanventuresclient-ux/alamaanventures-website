@@ -238,9 +238,9 @@ const ar: Dict = {
     ],
     founder: {
       label: "كلمة المؤسس",
-      name: "أسامة آدم سابووالا", // TODO: confirm Arabic spelling of the name
-      role: "المؤسس والرئيس التنفيذي",
-      photo: "/founder_alaman_ventures_Ushama_Adam_Saboowala.webp",
+      name: "أوشاما آدم سابووالا", // spelling from his office nameplate
+      role: "المؤسس ورئيس مجلس الإدارة",
+      photo: "/founder_alaman_ventures_Ushama_Adam_Saboowala.jpeg",
       message: [
         "حين اخترنا اسم «الأمان»، اخترنا وعدًا. فالأمان يعني السلامة وراحة البال، وهذا ما ينبغي أن يشعر به كل عميل حين يسلّمنا ملفه.",
         "سواء كنت تسجّل شركة، أو تؤمّن عقارًا، أو ترتّب سفرًا لعائلتك، فالعمل وراء ذلك دقيق وغالبًا غير مألوف. مهمتنا أن نحمل عنك هذا العبء: أن نشرح كل خطوة بوضوح، وأن نتفق على الرسوم قبل أن نبدأ، وأن نتابع كل معاملة حتى نهايتها.",

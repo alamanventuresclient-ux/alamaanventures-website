@@ -123,7 +123,7 @@ export default async function About({ params }: PageProps<"/[lang]/about">) {
                 alt={`${a.founder.name}, ${a.founder.role}`}
                 fill
                 sizes="(min-width: 1024px) 40vw, 100vw"
-                className="object-cover object-[57%_40%]"
+                className="object-cover object-[54%_30%]"
               />
             </div>
             <div className="relative p-8 sm:p-12 lg:p-16">

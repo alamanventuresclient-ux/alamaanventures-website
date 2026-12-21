@@ -237,8 +237,8 @@ const en = {
     founder: {
       label: "A message from our founder",
       name: "Ushama Adam Saboowala",
-      role: "Founder & CEO",
-      photo: "/founder_alaman_ventures_Ushama_Adam_Saboowala.webp",
+      role: "Founder & Chairman",
+      photo: "/founder_alaman_ventures_Ushama_Adam_Saboowala.jpeg",
       message: [
         "When we chose the name Alaman, we chose a promise. Amān means safety and peace of mind, and that is what every client should feel when they hand us their file.",
         "Whether you are registering a company, securing a property or arranging travel for your family, the work behind it is detailed and often unfamiliar. Our job is to carry that weight for you: to explain every step plainly, to agree fees before we begin, and to see every matter through to the end.",
