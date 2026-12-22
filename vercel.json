@@ -1,5 +1,7 @@
 {
   "redirects": [
+    { "source": "/", "has": [{ "type": "header", "key": "accept-language", "value": "^ar.*" }], "destination": "/ar/", "permanent": false },
+    { "source": "/", "destination": "/en/", "permanent": false },
     { "source": "/:lang(en|ar)/services/company-formation/", "destination": "/:lang/services/business-setup/", "permanent": true },
     { "source": "/:lang(en|ar)/services/business-consultancy/", "destination": "/:lang/services/business-setup/", "permanent": true }
   ]
