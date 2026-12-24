@@ -5,8 +5,8 @@ export const site = {
   nameAr: "شركة الأمان فينشرز",
   // Canonical, Open Graph, sitemap and JSON-LD URLs all use this. The domain must be live on Vercel,
   // or share previews lose their image.
-  url: "https://alamanventures.com",
-  email: "contact@alamanventures.sa",
+  url: "https://alamanventures.sa",
+  email: "contact@alamanventures.com", // TODO: switch to contact@alamanventures.sa once its MX records point to the mailbox
   phone: "+966 55 786 4433",
   whatsapp: "966557864433", // digits only, with country code
   addressEn: "Office 28, Floor 3, Alluqmani Business Centre, Souq Al Madina, Al Faili, Al Fath, Al Madinah Al Munawwarah, Saudi Arabia",
