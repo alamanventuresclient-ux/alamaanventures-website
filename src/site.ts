@@ -6,9 +6,9 @@ export const site = {
   // Canonical, Open Graph, sitemap and JSON-LD URLs all use this. The domain must be live on Vercel,
   // or share previews lose their image.
   url: "https://alamanventures.com",
-  email: "contact@alamanventures.com",
-  phone: "+966 53 561 7786",
-  whatsapp: "966535617786", // digits only, with country code
+  email: "contact@alamanventures.sa",
+  phone: "+966 55 786 4433",
+  whatsapp: "966557864433", // digits only, with country code
   addressEn: "Office 28, Floor 3, Alluqmani Business Centre, Souq Al Madina, Al Faili, Al Fath, Al Madinah Al Munawwarah, Saudi Arabia",
   addressAr: "مكتب 28، الطابق 3، مركز اللقماني للأعمال، سوق المدينة، الفيلي، الفتح، المدينة المنورة، المملكة العربية السعودية", // TODO: confirm Arabic spelling of the building and street names
   geo: { lat: 24.483001708984375, lng: 39.59672927856445 },

@@ -22,7 +22,7 @@ export const localPages: LocalPage[] = [
           h: "Business setup in Madinah, handled locally",
           p: [
             "Madinah (Medina) is one of the Kingdom's busiest cities for hospitality, retail, real estate and services. Setting up a company here involves several authorities, and each step depends on the one before it.",
-            "Our office in Alluqmani Business Centre handles the whole process for you, from the investment registration and Commercial Registration to activating your government portals and opening your company bank account. You deal with one team, in Arabic or English.",
+            "Our office in Alluqmani Business Centre handles the whole process for you, from the investment registration and Commercial Registration to activating your government portals and opening your company bank account. You deal with one team, in Arabic, English or Urdu.",
           ],
         },
         {
@@ -87,7 +87,7 @@ export const localPages: LocalPage[] = [
           h: "تأسيس الأعمال في المدينة المنورة بفريق محلي",
           p: [
             "المدينة المنورة من أنشط مدن المملكة في الضيافة والتجزئة والعقار والخدمات. وتأسيس شركة فيها يمر بعدة جهات، وكل خطوة تعتمد على ما قبلها.",
-            "يتولى مكتبنا في مركز اللقماني للأعمال الإجراءات كاملة نيابةً عنك، من تسجيل الاستثمار والسجل التجاري إلى تفعيل منصاتك الحكومية وفتح الحساب البنكي لشركتك. تتعامل مع فريق واحد، بالعربية أو الإنجليزية.",
+            "يتولى مكتبنا في مركز اللقماني للأعمال الإجراءات كاملة نيابةً عنك، من تسجيل الاستثمار والسجل التجاري إلى تفعيل منصاتك الحكومية وفتح الحساب البنكي لشركتك. تتعامل مع فريق واحد، بالعربية أو الإنجليزية أو الأردية.",
           ],
         },
         {

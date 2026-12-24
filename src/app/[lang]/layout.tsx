@@ -62,7 +62,9 @@ export default async function LangLayout({ children, params }: LayoutProps<"/[la
     geo: { "@type": "GeoCoordinates", latitude: site.geo.lat, longitude: site.geo.lng },
     hasMap: site.mapUrl,
     areaServed: "SA",
-    knowsLanguage: ["en", "ar"],
+    knowsLanguage: ["ar", "en", "ur"],
+    foundingDate: "2026",
+    identifier: { "@type": "PropertyValue", propertyID: "Commercial Registration (CR)", value: "7054056481" },
     founder: { "@type": "Person", name: t.about.founder.name, jobTitle: t.about.founder.role },
   };
 

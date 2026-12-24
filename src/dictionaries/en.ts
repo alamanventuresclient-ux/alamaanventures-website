@@ -61,7 +61,7 @@ const en = {
   stats: [
     { value: "3", label: "Service areas" },
     { value: "12", label: "Services under one roof" },
-    { value: "2", label: "Languages: Arabic & English" },
+    { value: "3", label: "Languages: Arabic, English & Urdu" },
     { value: "1", label: "Point of contact per client" },
   ],
   servicesSection: {
@@ -149,7 +149,7 @@ const en = {
       { title: "Local expertise", desc: "Deep knowledge of Saudi regulations, authorities and business culture." },
       { title: "One accountable team", desc: "Business setup, real estate and travel, coordinated by one point of contact." },
       { title: "Transparent pricing", desc: "Clear scope and fees agreed upfront. No surprises." },
-      { title: "Bilingual service", desc: "We work fluently in Arabic and English, in documents and in meetings." },
+      { title: "Multilingual service", desc: "We work in Arabic, English and Urdu, in documents and in meetings." },
     ],
   },
   process: {
@@ -207,19 +207,18 @@ const en = {
     nameWord: "أمان",
     nameTranslit: "a·mān",
     nameType: "noun, Arabic",
-    nameMeaning: "Safety; security; peace of mind.",
+    nameMeaning: "Peace; safety; security; protection.",
     storyTitle: "Why we exist",
     story: [
       "Doing business in a new market should not feel like a risk you take alone. We founded Al Aman Ventures so investors arriving in Saudi Arabia, and Saudi entrepreneurs building at home, have a partner who makes every step clear and every commitment kept.",
       "As the Kingdom opens new sectors under Vision 2030, opportunity moves fast and regulations evolve. We bring business setup, real estate and travel services together, so our clients deal with one team that sees the whole picture and answers for all of it.",
     ],
     glanceTitle: "At a glance",
-    // TODO: replace bracketed values with the client's real details.
     glance: [
       { label: "Headquarters", value: "Madinah, Kingdom of Saudi Arabia" },
-      { label: "Commercial Registration", value: "[CR number]" },
-      { label: "Established", value: "[Year]" },
-      { label: "Working languages", value: "Arabic · English" },
+      { label: "Commercial Registration", value: "7054056481" },
+      { label: "Established", value: "2026" },
+      { label: "Working languages", value: "Arabic · English · Urdu" },
       { label: "Practice areas", value: "Business setup · Real estate · Travel & visas" },
       { label: "Coverage", value: "Major cities across the Kingdom" },
     ],
@@ -240,7 +239,7 @@ const en = {
       role: "Founder & Chairman",
       photo: "/founder_alaman_ventures_Ushama_Adam_Saboowala.jpeg",
       message: [
-        "When we chose the name Al Aman, we chose a promise. Amān means safety and peace of mind, and that is what every client should feel when they hand us their file.",
+        "When we chose the name Al Aman, we chose a promise. Amān means peace, safety, security and protection, and that is what every client should feel when they hand us their file.",
         "Whether you are registering a company, securing a property or arranging travel for your family, the work behind it is detailed and often unfamiliar. Our job is to carry that weight for you: to explain every step plainly, to agree fees before we begin, and to see every matter through to the end.",
         "From our office in Madinah, we serve investors, entrepreneurs and families across the Kingdom. We measure our success by one thing: clients who return, and who send us the people they trust.",
       ],
@@ -264,7 +263,7 @@ const en = {
   },
   contact: {
     title: "Speak to an advisor, not a call centre.",
-    subtitle: "Every enquiry is read and answered by a member of our advisory team, in Arabic or English, within one business day.",
+    subtitle: "Every enquiry is read and answered by a member of our advisory team, in Arabic, English or Urdu, within one business day.",
     fastest: "Fastest",
     whatsappLabel: "WhatsApp",
     whatsappDesc: "Message an advisor directly",
