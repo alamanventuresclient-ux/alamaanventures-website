@@ -45,6 +45,7 @@ export default async function LocalPage({ params }: Props) {
       mainEntity: c.faqs.map((x) => ({ "@type": "Question", name: x.q, acceptedAnswer: { "@type": "Answer", text: x.a } })),
     },
     breadcrumbLd(lang, [
+      [t.nav.services, "/services/"],
       [service.title, servicePath],
       [c.title, path],
     ]),

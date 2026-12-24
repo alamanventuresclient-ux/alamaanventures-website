@@ -16,6 +16,11 @@ const en = {
       description:
         "Talk to an advisor in Madinah on WhatsApp, phone or email about company setup, PRO, VAT, property, or travel and visas. Free first consultation.",
     },
+    servicesIndex: {
+      title: "Our Services in Madinah & Saudi Arabia",
+      description:
+        "Business setup, PRO, VAT, translation and attestation; real estate, leasing and construction; flights, hotels and visit visas. All from one Madinah team.",
+    },
     services: {
       "business-setup": {
         title: "PRO, VAT & Business Setup Services in KSA",

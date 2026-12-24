@@ -46,7 +46,10 @@ export default async function ServicePage({ params }: Props) {
       "@type": "FAQPage",
       mainEntity: s.faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
     },
-    breadcrumbLd(lang, [[s.title, `/services/${slug}/`]]),
+    breadcrumbLd(lang, [
+      [t.nav.services, "/services/"],
+      [s.title, `/services/${slug}/`],
+    ]),
   ];
 
   return (

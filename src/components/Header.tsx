@@ -34,7 +34,7 @@ export function Header({ lang, nav }: { lang: Lang; nav: Dict["nav"] }) {
 
   const links = [
     { href: `/${lang}/`, label: nav.home },
-    { href: `/${lang}/#services`, label: nav.services },
+    { href: `/${lang}/services/`, label: nav.services },
     { href: `/${lang}/about/`, label: nav.about },
     { href: `/${lang}/blog/`, label: nav.blog },
     { href: `/${lang}/contact/`, label: nav.contact },
