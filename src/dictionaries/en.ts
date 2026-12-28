@@ -240,7 +240,7 @@ const en = {
     ],
     founder: {
       label: "A message from our founder",
-      name: "Ushama Adam Saboowala",
+      name: "Ushama Adam Saboowala (Sufyan Madni)",
       role: "Founder & Chairman",
       photo: "/founder_alaman_ventures_Ushama_Adam_Saboowala.jpeg",
       message: [
