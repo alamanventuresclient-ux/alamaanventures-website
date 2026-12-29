@@ -10,6 +10,7 @@
     "postinstall": "node -e \"require('fs').cpSync('node_modules/@next/swc-wasm-nodejs','node_modules/next/wasm/@next/swc-wasm-nodejs',{recursive:true})\""
   },
   "dependencies": {
+    "@vercel/analytics": "^2.0.1",
     "motion": "^15.0.2",
     "next": "16.5.1",
     "react": "19.3.1",
