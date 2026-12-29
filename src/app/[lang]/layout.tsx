@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Analytics } from "@vercel/analytics/next";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 import { Almarai, Geist, Noto_Naskh_Arabic } from "next/font/google";
 import { getDict, isLang, langs, pageMeta } from "@/i18n";
 import { site } from "@/site";
@@ -93,6 +94,7 @@ export default async function LangLayout({ children, params }: LayoutProps<"/[la
         <ScrollReveal />
         <WhatsAppFab label={t.cta.whatsapp} message={t.contact.waMessage} />
         <Analytics />
+        <SpeedInsights/>
       </body>
     </html>
   );
